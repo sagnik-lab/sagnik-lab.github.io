@@ -1,0 +1,40 @@
+
+name: Auto Extract IMDbPlay ZIPs
+
+on:
+  push:
+    paths:
+      - 'imdbplay/*.zip'
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract all ZIP files
+        run: |
+          shopt -s nullglob nocaseglob
+
+          for zip in imdbplay/*.zip; do
+            echo "Extracting: $zip"
+            unzip -o "$zip" -d imdbplay/
+            rm "$zip"
+          done
+
+      - name: Commit extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A imdbplay/
+
+          if ! git diff --cached --quiet; then
+            git commit -m "Automatically extract website ZIPs"
+            git push
+          fi
