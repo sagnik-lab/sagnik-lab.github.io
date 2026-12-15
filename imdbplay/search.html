@@ -2,6 +2,23 @@
 <html lang="en">
   <head>
     <base href="/imdbplay/" />
+<script>
+      (function () {
+        var path = window.location.pathname;
+        var base = "/imdbplay";
+        if (path.indexOf(base + "/") !== 0 && path !== base && path !== base + "/") return;
+        var relative = path.slice(base.length);
+        if (/\.html$/i.test(relative)) {
+          relative = relative.replace(/\.html$/i, "");
+          if (relative === "/index") relative = "/";
+          // Older/shared platform URLs use /platforms/slug.html;
+          // the application route is /platform/slug.
+          relative = relative.replace(/^\/platforms\//, "/platform/");
+          var next = base + (relative || "/") + window.location.search + window.location.hash;
+          window.history.replaceState(null, "", next);
+        }
+      })();
+    </script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="preload" as="image" href="icon-96.png" />

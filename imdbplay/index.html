@@ -6,8 +6,16 @@
       (function () {
         var params = new URLSearchParams(window.location.search);
         var requested = params.get("__gh_route");
-        if (requested) {
-          history.replaceState(null, "", requested);
+        if (requested) history.replaceState(null, "", requested);
+        var base = "/imdbplay";
+        var path = window.location.pathname;
+        if (path.indexOf(base + "/") !== 0 && path !== base && path !== base + "/") return;
+        var relative = path.slice(base.length);
+        if (/\.html$/i.test(relative)) {
+          relative = relative.replace(/\.html$/i, "");
+          if (relative === "/index") relative = "/";
+          relative = relative.replace(/^\/platforms\//, "/platform/");
+          history.replaceState(null, "", base + (relative || "/") + window.location.search + window.location.hash);
         }
       })();
     </script>

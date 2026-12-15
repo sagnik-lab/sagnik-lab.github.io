@@ -2499,7 +2499,7 @@ function Bn({ onClassic: e }) {
                   className: `flex items-center gap-2.5 pl-2 pr-3`,
                   children: [
                     (0, F.jsx)(`img`, {
-                      src: `/icon-96.png`,
+                      src: `/imdbplay/icon-96.png`,
                       alt: `IMDB Play`,
                       className: `h-8 w-8 rounded-full object-cover ring-1 ring-white/15`,
                     }),
@@ -2595,7 +2595,7 @@ function Bn({ onClassic: e }) {
                     className: `flex h-11 items-center gap-2 rounded-full glass-sheet pl-1.5 pr-4 animate-sheet-in`,
                     children: [
                       (0, F.jsx)(`img`, {
-                        src: `/icon-96.png`,
+                        src: `/imdbplay/icon-96.png`,
                         alt: `IMDB Play`,
                         className: `h-8 w-8 rounded-full object-cover ring-1 ring-white/15`,
                       }),
@@ -2780,7 +2780,7 @@ function Yn({ onBeta: e }) {
             className: `flex items-center gap-2 shrink-0`,
             children: [
               (0, F.jsx)(`img`, {
-                src: `/icon-96.png`,
+                src: `/imdbplay/icon-96.png`,
                 alt: `IMDB Play`,
                 className: `h-9 w-9 rounded-xl shadow-lg shadow-brand/20 object-cover`,
               }),
@@ -3193,7 +3193,7 @@ function dr({ trust: e = !1 }) {
                   className: `inline-flex items-center gap-2.5`,
                   children: [
                     (0, F.jsx)(`img`, {
-                      src: `/icon-96.png`,
+                      src: `/imdbplay/icon-96.png`,
                       alt: `IMDB Play`,
                       width: 36,
                       height: 36,

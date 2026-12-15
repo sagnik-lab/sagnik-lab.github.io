@@ -211,7 +211,7 @@ function S() {
                                                     c.poster(
                                                       e.poster_path,
                                                       `w200`,
-                                                    ) || `/icon-96.png`,
+                                                    ) || `/imdbplay/icon-96.png`,
                                                   alt: ``,
                                                   loading: `lazy`,
                                                   className: `h-12 w-8 rounded object-cover`,

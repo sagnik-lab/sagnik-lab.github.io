@@ -74,7 +74,7 @@ var f = i(`coffee`, [
       name: `USDT`,
       network: `BNB Smart Chain (BEP20)`,
       address: `0x97c513d8e79abf52b9d5011366fc0f0e4a9ea694`,
-      qr: `/support/usdt-bep20.webp`,
+      qr: `/imdbplay/support/usdt-bep20.webp`,
       note: `Send only USDT or BNB on BEP20. Other networks will be lost.`,
     },
     {
@@ -82,7 +82,7 @@ var f = i(`coffee`, [
       name: `Solana`,
       network: `Solana`,
       address: `2Xxqp1V5BPCBZWGSfeFUDHmWxMW4eGEnAUt81Z65fc6p`,
-      qr: `/support/solana.webp`,
+      qr: `/imdbplay/support/solana.webp`,
       note: `Send SOL on the Solana network only.`,
     },
   ];
@@ -218,7 +218,7 @@ function S() {
                   (0, g.jsx)(`div`, {
                     className: `mt-4`,
                     children: (0, g.jsx)(b, {
-                      src: `/support/binance-pay.webp`,
+                      src: `/imdbplay/support/binance-pay.webp`,
                       alt: `Binance Pay QR code`,
                     }),
                   }),

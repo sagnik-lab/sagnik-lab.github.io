@@ -3,15 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Redirecting…</title>
+  <meta name="robots" content="noindex">
+  <title>Redirecting… | IMDbPlay</title>
   <script>
     (function () {
-      var path = window.location.pathname;
       var base = "/imdbplay";
-      var requested = path + window.location.search + window.location.hash;
+      var path = window.location.pathname;
+      var relative = path.indexOf(base) === 0 ? path.slice(base.length) : path;
+      if (/\.html$/i.test(relative)) {
+        relative = relative.replace(/\.html$/i, "");
+        if (relative === "/index") relative = "/";
+        relative = relative.replace(/^\/platforms\//, "/platform/");
+      }
+      var requested = base + (relative || "/") + window.location.search + window.location.hash;
       window.location.replace(base + "/?__gh_route=" + encodeURIComponent(requested));
     })();
   </script>
 </head>
-<body>Redirecting…</body>
+<body>Opening IMDbPlay…</body>
 </html>
