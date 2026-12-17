@@ -17,6 +17,7 @@ import { n as g, t as _ } from "./server-Dn2eCmBB.js";
 import { t as v } from "./info-DSle47zb.js";
 import { n as y, t as b } from "./button-VaSRaHT9.js";
 import { t as x } from "./play-CdyOTbk3.js";
+import { t as S } from "./shield-check-CeZgFhRF.js";
 import { H as C, b as w, c as T, x as E } from "./index-Bm3Ynoxw.js";
 import {
   a as D,
@@ -126,6 +127,32 @@ var re = s(`calendar`, [
     ],
     [`path`, { d: `M12 8v4`, key: `1got3b` }],
     [`path`, { d: `M12 16h.01`, key: `1drbdi` }],
+  ]),
+  fe = s(`shield-off`, [
+    [`path`, { d: `m2 2 20 20`, key: `1ooewy` }],
+    [
+      `path`,
+      {
+        d: `M5 5a1 1 0 0 0-1 1v7c0 5 3.5 7.5 7.67 8.94a1 1 0 0 0 .67.01c2.35-.82 4.48-1.97 5.9-3.71`,
+        key: `1jlk70`,
+      },
+    ],
+    [
+      `path`,
+      {
+        d: `M9.309 3.652A12.252 12.252 0 0 0 11.24 2.28a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1v7a9.784 9.784 0 0 1-.08 1.264`,
+        key: `18rp1v`,
+      },
+    ],
+  ]),
+  pe = s(`shield`, [
+    [
+      `path`,
+      {
+        d: `M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z`,
+        key: `oel41y`,
+      },
+    ],
   ]),
   me = s(`user`, [
     [`path`, { d: `M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2`, key: `975kel` }],
@@ -238,6 +265,8 @@ var re = s(`calendar`, [
   ],
   R = e(),
   _e = 12e3,
+  ve = `allow-scripts allow-same-origin allow-forms allow-presentation allow-orientation-lock allow-pointer-lock`,
+  ye = `imdbplay:adshield`,
   be = (e, t) => `imdbplay:progress:${e}:${t}`;
 function xe(e, t) {
   return typeof window > `u`
@@ -257,6 +286,7 @@ function Se({
     [u, f] = (0, L.useState)(!0),
     [p, m] = (0, L.useState)(0),
     [h, g] = (0, L.useState)(!1),
+    [S, C] = (0, L.useState)(!1),
     [w, T] = (0, L.useState)(0),
     E = (0, L.useRef)(null),
     D = (0, L.useRef)(null),
@@ -270,7 +300,16 @@ function Se({
       ? `https://www.youtube-nocookie.com/embed/${a}?autoplay=1&rel=0&modestbranding=1`
       : ``,
     M = c === `trailer` && !!j,
-    N = M ? j : A;
+    N = M ? j : A,
+    ee = S && !M;
+  (0, L.useEffect)(() => {
+    let e = window.localStorage.getItem(ye);
+    e !== null && C(e === `1`);
+  }, []);
+  let P = (0, L.useCallback)(() => {
+    (C((e) => (window.localStorage.setItem(ye, e ? `0` : `1`), !e)),
+      m((e) => e + 1));
+  }, []);
   ((0, L.useEffect)(() => {
     (s(0),
       g(!1),
@@ -366,6 +405,28 @@ function Se({
               }),
               (0, R.jsxs)(b, {
                 type: `button`,
+                onClick: P,
+                variant: `secondary`,
+                size: `sm`,
+                className: d(
+                  `h-9`,
+                  S ? `border-brand/50 text-brand` : `text-muted-foreground`,
+                ),
+                title: `Blocks pop-up windows and forced redirects from the video server`,
+                children: [
+                  S
+                    ? (0, R.jsx)(pe, { className: `h-4 w-4` })
+                    : (0, R.jsx)(fe, { className: `h-4 w-4` }),
+                  (0, R.jsx)(`span`, {
+                    className: `hidden sm:inline`,
+                    children: `Pop-up shield`,
+                  }),
+                  ` `,
+                  S ? `on` : `off`,
+                ],
+              }),
+              (0, R.jsxs)(b, {
+                type: `button`,
                 onClick: te,
                 variant: `secondary`,
                 size: `sm`,
@@ -376,39 +437,6 @@ function Se({
                     className: `hidden sm:inline`,
                     children: `Full screen`,
                   }),
-                ],
-              }),
-              (0, R.jsxs)(`div`, {
-                className: `basis-full ml-auto flex justify-end items-center gap-2 rounded-full glass-chip px-3 py-1.5 text-xs text-muted-foreground sm:hidden`,
-                children: [
-                  (0, R.jsxs)(`span`, {
-                    className: `relative flex h-2 w-2`,
-                    children: [
-                      (0, R.jsx)(`span`, {
-                        className: d(
-                          `absolute inline-flex h-full w-full rounded-full opacity-60`,
-                          u ? `animate-ping bg-brand` : `bg-emerald-400`,
-                        ),
-                      }),
-                      (0, R.jsx)(`span`, {
-                        className: d(
-                          `relative inline-flex h-2 w-2 rounded-full`,
-                          u ? `bg-brand` : `bg-emerald-400`,
-                        ),
-                      }),
-                    ],
-                  }),
-                  M
-                    ? `Trailer first, sources stay ready`
-                    : (0, R.jsxs)(R.Fragment, {
-                        children: [
-                          `Server `,
-                          (0, R.jsx)(`span`, {
-                            className: `font-semibold text-foreground`,
-                            children: k.name,
-                          }),
-                        ],
-                      }),
                 ],
               }),
               (0, R.jsxs)(`div`, {
@@ -475,11 +503,12 @@ function Se({
                     title: M ? `Trailer player` : `${k.name} player`,
                     allow: `autoplay; fullscreen; encrypted-media; picture-in-picture; clipboard-write`,
                     allowFullScreen: !0,
+                    ...(ee ? { sandbox: ve } : {}),
                     referrerPolicy: `origin`,
                     onLoad: F,
                     className: `absolute inset-0 h-full w-full border-0`,
                   },
-                  `${c}-${p}-${N}`,
+                  `${c}-${p}-${ee ? `s` : `n`}-${N}`,
                 ),
               ],
             }),
@@ -556,7 +585,7 @@ function Se({
             children: (0, R.jsx)(v, { className: `h-3.5 w-3.5` }),
           }),
           (0, R.jsx)(`p`, {
-            children: `IMDbPlay is completely free and we never run ads. Any ad or new tab you see comes from the video server itself. Use a good ad blocker and redirect blocker in your browser for a clean run. IMDbPlay believes in an ad free viewing experience.`,
+            children: `IMDbPlay is completely free and we never run ads. Any ad or new tab you see comes from the video server itself. Keep the pop-up shield on, and use a good ad blocker and redirect blocker in your browser for a clean run. If a server refuses to play with the shield on, turn it off for that server or move to the next one. IMDbPlay believes in an ad free viewing experience.`,
           }),
         ],
       }),
