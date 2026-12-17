@@ -440,7 +440,7 @@ function Se({
                 ],
               }),
               (0, R.jsxs)(`div`, {
-                className: `ml-auto hidden items-center gap-2 rounded-full glass-chip px-3 py-1.5 text-xs text-muted-foreground sm:inline-flex`,
+                className: `ml-auto inline-flex items-center gap-2 rounded-full glass-chip px-3 py-1.5 text-xs text-muted-foreground`,
                 children: [
                   (0, R.jsxs)(`span`, {
                     className: `relative flex h-2 w-2`,
