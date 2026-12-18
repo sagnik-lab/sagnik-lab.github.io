@@ -41,6 +41,52 @@ function s() {
                 className: `mt-10 space-y-5 pb-6`,
                 children: [
                   (0, a.jsxs)(o, {
+                    id: `credits`,
+                    title: `Credits & ownership`,
+                    children: [
+                      (0, a.jsx)(`p`, {
+                        className: `text-base font-semibold text-foreground`,
+                        children: `IMDbPlay was originally created and developed by Sanjay Choudhary. He is the person behind this project and deserves the credit for building it.`,
+                      }),
+                      (0, a.jsx)(`p`, {
+                        children: `My contribution has been limited to fixing some bugs, making a few improvements and redeploying the website. I am not the original creator. The complete ownership and original credit for IMDbPlay belong to Sanjay Choudhary.`,
+                      }),
+                      (0, a.jsxs)(`p`, {
+                        className: `text-foreground`,
+                        children: [
+                          `You can find him on GitHub: `,
+                          (0, a.jsx)(`a`, {
+                            href: `https://github.com/cu-sanjay`,
+                            target: `_blank`,
+                            rel: `noopener noreferrer`,
+                            className: `font-semibold text-brand hover:underline`,
+                            children: `🐙 @cu-sanjay`,
+                          }),
+                        ],
+                      }),
+                      (0, a.jsxs)(`p`, {
+                        className: `text-foreground`,
+                        children: [
+                          `You can find the original website here: `,
+                          (0, a.jsxs)(`a`, {
+                            href: `https://imdbplay.tech`,
+                            target: `_blank`,
+                            rel: `noopener noreferrer`,
+                            className: `inline-flex items-center gap-2 font-semibold text-brand hover:underline`,
+                            children: [
+                              (0, a.jsx)(`img`, {
+                                src: `/imdbplay/icon.png`,
+                                alt: `IMDbPlay logo`,
+                                className: `h-5 w-5 rounded-md object-contain`,
+                              }),
+                              `IMDbPlay`,
+                            ],
+                          }),
+                        ],
+                      }),
+                    ],
+                  }),
+                  (0, a.jsxs)(o, {
                     id: `story`,
                     title: `Our story`,
                     children: [

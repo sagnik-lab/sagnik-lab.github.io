@@ -25817,7 +25817,7 @@ var qf = {
         { property: `og:url`, content: `/watchlist` },
         { name: `robots`, content: `noindex` },
       ],
-      links: [{ rel: `canonical`, href: `/watchlist` }],
+      links: [{ rel: `canonical`, href: `/imdbplay/watchlist` }],
     }),
     component: Oc(
       () =>

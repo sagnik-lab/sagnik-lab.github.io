@@ -39,7 +39,7 @@ function a({ title: e, items: a, emptyHint: o, removable: s }) {
                     className: `group relative w-[260px] sm:w-[300px] shrink-0 snap-start hover-lift`,
                     children: [
                       (0, i.jsx)(`a`, {
-                        href: r,
+                        href: `/imdbplay${r}`,
                         children: (0, i.jsxs)(`div`, {
                           className: `relative aspect-video overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-all duration-400 group-hover:ring-brand/60 group-hover:shadow-[0_26px_50px_-20px_rgb(0_0_0/0.75)]`,
                           children: [

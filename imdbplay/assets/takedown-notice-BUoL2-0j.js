@@ -190,9 +190,9 @@ var re = s(`calendar`, [
       id: `vidstuck`,
       name: `Server 4`,
       note: `Extra backup when others fail`,
-      movie: ({ tmdb: e }) => `https://vidstuck.xyz/embed/movie/${e}`,
+      movie: ({ tmdb: e }) => `https://vidstuck.st/embed/movie/${e}`,
       tv: ({ tmdb: e, season: t = 1, episode: n = 1 }) =>
-        `https://vidstuck.xyz/embed/tv/${e}/${t}/${n}`,
+        `https://vidstuck.st/embed/tv/${e}/${t}/${n}`,
     },
     {
       id: `vaplayer`,
@@ -233,9 +233,10 @@ var re = s(`calendar`, [
       id: `s3`,
       name: `Server 9`,
       note: `Reliable server, plays inside the page`,
-      movie: ({ tmdb: e }) => `https://vidsrc.wiki/embed/movie/${e}`,
+      movie: ({ tmdb: e, imdb: t }) =>
+        `https://vidsrc.sh/embed/movie/${t || e}`,
       tv: ({ tmdb: e, season: t = 1, episode: n = 1 }) =>
-        `https://vidsrc.wiki/embed/tv/${e}/${t}/${n}`,
+        `https://vidsrc.sh/embed/tv/${e}/${t}/${n}`,
     },
     {
       id: `s4`,
