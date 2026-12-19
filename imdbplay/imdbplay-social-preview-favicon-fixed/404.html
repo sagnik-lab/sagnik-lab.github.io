@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex" name="robots"/>
+<title>Redirecting… | IMDbPlay</title>
+<script>
+    (function () {
+      var base = "/imdbplay";
+      var path = window.location.pathname;
+      var relative = path.indexOf(base) === 0 ? path.slice(base.length) : path;
+      if (/\.html$/i.test(relative)) {
+        relative = relative.replace(/\.html$/i, "");
+        if (relative === "/index") relative = "/";
+        relative = relative.replace(/^\/platforms\//, "/platform/");
+      }
+      var requested = base + (relative || "/") + window.location.search + window.location.hash;
+      window.location.replace(base + "/?__gh_route=" + encodeURIComponent(requested));
+    })();
+  </script>
+<meta content="https://sagnik-lab.github.io/imdbplay/og-cover.jpg" property="og:image"/><meta content="https://sagnik-lab.github.io/imdbplay/og-cover.jpg" property="og:image:secure_url"/><meta content="image/jpeg" property="og:image:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="IMDbPlay - Watch Movies &amp; TV Shows Free" property="og:image:alt"/><meta content="summary_large_image" name="twitter:card"/><meta content="https://sagnik-lab.github.io/imdbplay/og-cover.jpg" name="twitter:image"/><meta content="IMDbPlay" property="og:site_name"/><meta content="IMDbPlay | Watch Movies &amp; TV Shows Free" property="og:title"/><meta content="Watch movies, TV shows and web series on IMDbPlay." property="og:description"/><meta content="website" property="og:type"/><meta content="https://sagnik-lab.github.io/imdbplay/" property="og:url"/><meta content="@imdbplay" name="twitter:site"/><link href="https://sagnik-lab.github.io/imdbplay/favicon.ico" rel="icon"/><link href="https://sagnik-lab.github.io/imdbplay/icon.png" rel="icon"/><link href="https://sagnik-lab.github.io/imdbplay/icon.png" rel="shortcut icon"/><link href="https://sagnik-lab.github.io/imdbplay/apple-touch-icon.png" rel="apple-touch-icon"/></head>
+<body>Opening IMDbPlay…</body>
+</html>

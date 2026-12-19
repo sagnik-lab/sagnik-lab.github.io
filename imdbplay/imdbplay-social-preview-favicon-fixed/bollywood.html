@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<base href="/imdbplay/"/>
+<script>
+      (function () {
+        var path = window.location.pathname;
+        var base = "/imdbplay";
+        if (path.indexOf(base + "/") !== 0 && path !== base && path !== base + "/") return;
+        var relative = path.slice(base.length);
+        if (/\.html$/i.test(relative)) {
+          relative = relative.replace(/\.html$/i, "");
+          if (relative === "/index") relative = "/";
+          // Older/shared platform URLs use /platforms/slug.html;
+          // the application route is /platform/slug.
+          relative = relative.replace(/^\/platforms\//, "/platform/");
+          var next = base + (relative || "/") + window.location.search + window.location.hash;
+          window.history.replaceState(null, "", next);
+        }
+      })();
+    </script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link as="image" href="https://sagnik-lab.github.io/imdbplay/icon-96.png" rel="preload"/>
+<link data-precedence="default" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link data-precedence="default" href="assets/styles-Dm38Dmp9.css" rel="stylesheet"/>
+<title>
+      Bollywood Movies &amp; Hindi Web Series | Watch Free HD | IMDB Play
+    </title>
+<meta content="#0B0B10" name="theme-color"/>
+<meta content="IMDB Play" name="application-name"/>
+<meta content="IMDB Play" name="apple-mobile-web-app-title"/>
+<meta content="IMDB Play" name="author"/>
+<meta content="IMDB Play" property="og:site_name"/>
+<meta content="@imdbplay" name="twitter:site"/>
+<meta content="xHgltN5eFvdV-XEOtg46GqJXo7OREl5ATyyghDHPydU" name="google-site-verification"/>
+<meta content="B94CCCC181BCFE826DDD61CEED08959B" name="msvalidate.01"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
+<meta content="Stream Bollywood hits, Hindi web series, all time blockbusters and South Indian dubbed cinema free in HD. Watch Dhurandhar, Jawan, Pathaan, Animal, Mirzapur, Panchayat and more." name="description"/>
+<meta content="bollywood movies free, hindi movies online, watch hindi web series, indian movies free hd, dhurandhar online, jawan online, pathaan online, animal movie, mirzapur watch free, panchayat online, south indian dubbed hindi, tollywood hindi dubbed, netmirror bollywood, indian netflix alternative" name="keywords"/>
+<meta content="Bollywood &amp; Hindi Web Series Free on IMDB Play" property="og:title"/>
+<meta content="Latest Bollywood hits, blockbusters, Hindi web series and South Indian cinema. Free HD streaming with multiple sources." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://sagnik-lab.github.io/imdbplay/bollywood" property="og:url"/>
+<meta content="https://sagnik-lab.github.io/imdbplay/og-cover.jpg" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://sagnik-lab.github.io/imdbplay/og-cover.jpg" name="twitter:image"/>
+<link href="assets/index-Bm3Ynoxw.js" rel="modulepreload"/>
+<link href="assets/useSelector-Arju1Fqk.js" rel="modulepreload"/>
+<link href="assets/footer-CsWNUCO3.js" rel="modulepreload"/>
+<link href="assets/root-CDpNo7ef.js" rel="modulepreload"/>
+<link href="assets/firebase-CLTNYJaH.js" rel="modulepreload"/>
+<link href="assets/tmdb-xYjEm1g-.js" rel="modulepreload"/>
+<link href="assets/bollywood-DAoDML0O.js" rel="modulepreload"/>
+<link href="assets/seo-content-DO8e_ssh.js" rel="modulepreload"/>
+<link href="assets/useQuery-fu1fQfhM.js" rel="modulepreload"/>
+<link href="assets/media-row-B-p01Bsx.js" rel="modulepreload"/>
+<link href="assets/genre-bar-453Kxwzo.js" rel="modulepreload"/>
+<link href="assets/lazy-media-row-CX_zopGE.js" rel="modulepreload"/>
+<link href="assets/page-header-BLPAznfu.js" rel="modulepreload"/>
+<link href="assets/poster-card-CJ4i30rc.js" rel="modulepreload"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://image.tmdb.org" rel="preconnect"/>
+<link href="https://api.themoviedb.org" rel="preconnect"/>
+<link href="https://image.tmdb.org" rel="dns-prefetch"/>
+
+
+
+
+<link href="https://sagnik-lab.github.io/imdbplay/bollywood" rel="canonical"/>
+<script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://sagnik-lab.github.io/imdbplay/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Bollywood",
+            "item": "https://sagnik-lab.github.io/imdbplay/bollywood"
+          }
+        ]
+      }
+    </script>
+<script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the difference between the IMDbPlay Extension and IMDbPlay Web?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The IMDbPlay Extension is built for laptops and desktops, currently features 1 streaming source, and supports English content, with more sources expanding soon. The IMDbPlay Web platform is accessible anywhere on any device, offering over 10 high speed streaming servers, multi language audio support, and effortless content discovery across multiple mirrors."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is IMDbPlay paid, or is any subscription required?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "IMDbPlay is 100 percent completely free with zero subscription or registration required. All popup ads or redirects you may encounter come directly from third party movie stream providers, not from IMDbPlay or its owners. We strongly recommend using reputable ad blockers and redirect blockers. Never click on redirect ad links."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I save movies to watch later or download for offline use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can save any movie or show to your personal Wishlist without logging in, it automatically saves in your browser storage. Regarding downloads, only select third party servers currently support offline downloads. A dedicated download engine is on our roadmap, but technical challenges with file compression and data saving conversions mean it will not be available immediately. We are actively working on it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I do if a movie or show is not found?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Head over to our Request page. You can drop your movie or show request, report broken links, or leave feedback. Things might feel a bit messy during the initial rollout, but we are striving daily to give you the ultimate free streaming experience in one place."
+            }
+          }
+        ]
+      }
+    </script>
+<meta content="https://sagnik-lab.github.io/imdbplay/og-cover.jpg" property="og:image:secure_url"/><meta content="image/jpeg" property="og:image:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="IMDbPlay - Watch Movies &amp; TV Shows Free" property="og:image:alt"/><link href="https://sagnik-lab.github.io/imdbplay/favicon.ico" rel="icon"/><link href="https://sagnik-lab.github.io/imdbplay/icon.png" rel="icon"/><link href="https://sagnik-lab.github.io/imdbplay/icon.png" rel="shortcut icon"/><link href="https://sagnik-lab.github.io/imdbplay/apple-touch-icon.png" rel="apple-touch-icon"/></head>
+<body>
+<!--$-->
+<div class="min-h-screen">
+<header class="fixed inset-x-0 top-0 z-50 pointer-events-none">
+<div class="hidden md:flex justify-center pt-4 px-4">
+<div class="pointer-events-auto relative flex w-full max-w-5xl items-center gap-1 rounded-full glass-sheet p-1.5 animate-sheet-in">
+<a class="flex items-center gap-2.5 pl-2 pr-3" href="index.html"><img alt="IMDB Play" class="h-8 w-8 rounded-full object-cover ring-1 ring-white/15" src="icon-96.png"/><span class="font-semibold tracking-tight">IMDB <span class="text-brand">Play</span></span></a>
+<nav class="flex items-center gap-0.5 rounded-full bg-(--chip-bg) p-1">
+<a class="rounded-full px-4 py-1.5 text-sm font-medium transition-all duration-200 text-muted-foreground hover:text-foreground hover:bg-(--chip-bg-hover)" href="index.html">Home</a><a class="rounded-full px-4 py-1.5 text-sm font-medium transition-all duration-200 text-muted-foreground hover:text-foreground hover:bg-(--chip-bg-hover)" href="movies.html">Movies</a><a class="rounded-full px-4 py-1.5 text-sm font-medium transition-all duration-200 text-muted-foreground hover:text-foreground hover:bg-(--chip-bg-hover)" href="tv.html">TV</a><a aria-current="page" class="rounded-full px-4 py-1.5 text-sm font-medium transition-all duration-200 bg-foreground text-background shadow-sm active" data-status="active" href="bollywood.html">Bollywood</a>
+</nav>
+<form class="ml-auto flex-1 max-w-xs">
+<div class="relative">
+<svg aria-hidden="true" class="lucide lucide-search pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m21 21-4.34-4.34"></path>
+<circle cx="11" cy="11" r="8"></circle></svg><input class="h-9 w-full rounded-full glass-chip pl-10 pr-4 text-sm outline-none placeholder:text-muted-foreground focus:border-brand/50 focus:ring-2 focus:ring-brand/25" placeholder="Search films, shows, actors" type="search" value=""/>
+</div>
+</form>
+<a class="flex h-9 items-center gap-1.5 rounded-full px-4 text-sm font-medium press glass-chip" href="watchlist.html"><svg aria-hidden="true" class="lucide lucide-heart h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"></path>
+</svg>
+              My List</a><button aria-expanded="false" aria-label="Settings" class="grid h-9 w-9 place-items-center rounded-full glass-chip press">
+<svg aria-hidden="true" class="lucide lucide-settings h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"></path>
+<circle cx="12" cy="12" r="3"></circle>
+</svg>
+</button>
+</div>
+</div>
+<div class="md:hidden px-3 pt-3">
+<div class="pointer-events-auto relative flex items-start justify-between gap-2">
+<a class="flex h-11 items-center gap-2 rounded-full glass-sheet pl-1.5 pr-4 animate-sheet-in" href="index.html"><img alt="IMDB Play" class="h-8 w-8 rounded-full object-cover ring-1 ring-white/15" src="icon-96.png"/><span class="text-sm font-semibold tracking-tight">IMDB <span class="text-brand">Play</span></span></a>
+<div class="relative flex items-center gap-1 rounded-full glass-sheet p-1 animate-sheet-in">
+<button aria-expanded="false" aria-label="Search" class="grid h-9 w-9 place-items-center rounded-full glass-chip press">
+<svg aria-hidden="true" class="lucide lucide-search h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m21 21-4.34-4.34"></path>
+<circle cx="11" cy="11" r="8"></circle>
+</svg></button><button aria-expanded="false" aria-label="Settings" class="grid h-9 w-9 place-items-center rounded-full glass-chip press">
+<svg aria-hidden="true" class="lucide lucide-settings h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"></path>
+<circle cx="12" cy="12" r="3"></circle>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</header>
+<nav aria-label="Primary" class="md:hidden fixed inset-x-0 bottom-0 z-50 pointer-events-none px-3 pb-[max(env(safe-area-inset-bottom),0.75rem)]">
+<div class="pointer-events-auto mx-auto flex max-w-md items-center justify-between gap-1 rounded-full glass-sheet p-1.5 animate-dock-in">
+<a aria-label="Home" class="flex h-11 items-center justify-center gap-1.5 rounded-full text-sm font-medium transition-all duration-300 press flex-1 text-muted-foreground hover:text-foreground" href="index.html"><svg aria-hidden="true" class="lucide lucide-house h-[18px] w-[18px] shrink-0" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+<path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg></a><a aria-label="Movies" class="flex h-11 items-center justify-center gap-1.5 rounded-full text-sm font-medium transition-all duration-300 press flex-1 text-muted-foreground hover:text-foreground" href="movies.html"><svg aria-hidden="true" class="lucide lucide-film h-[18px] w-[18px] shrink-0" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<rect height="18" rx="2" width="18" x="3" y="3"></rect>
+<path d="M7 3v18"></path>
+<path d="M3 7.5h4"></path>
+<path d="M3 12h18"></path>
+<path d="M3 16.5h4"></path>
+<path d="M17 3v18"></path>
+<path d="M17 7.5h4"></path>
+<path d="M17 16.5h4"></path></svg></a><a aria-label="TV" class="flex h-11 items-center justify-center gap-1.5 rounded-full text-sm font-medium transition-all duration-300 press flex-1 text-muted-foreground hover:text-foreground" href="tv.html"><svg aria-hidden="true" class="lucide lucide-tv h-[18px] w-[18px] shrink-0" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m17 2-5 5-5-5"></path>
+<rect height="15" rx="2" width="20" x="2" y="7"></rect></svg></a><a aria-current="page" aria-label="Bollywood" class="flex h-11 items-center justify-center gap-1.5 rounded-full text-sm font-medium transition-all duration-300 press flex-[1.6] bg-foreground text-background shadow-sm px-3 active" data-status="active" href="bollywood.html"><svg aria-hidden="true" class="lucide lucide-sparkles h-[18px] w-[18px] shrink-0" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path>
+<path d="M20 2v4"></path>
+<path d="M22 4h-4"></path>
+<circle cx="4" cy="20" r="2"></circle></svg><span class="truncate text-[13px]">Bollywood</span></a><a aria-label="My List" class="flex h-11 items-center justify-center gap-1.5 rounded-full text-sm font-medium transition-all duration-300 press flex-1 text-muted-foreground hover:text-foreground" href="watchlist.html"><svg aria-hidden="true" class="lucide lucide-heart h-[18px] w-[18px] shrink-0" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"></path></svg></a>
+</div>
+</nav>
+<main class="pt-24">
+<div class="mx-auto px-4 sm:px-6 max-w-7xl">
+<div class="inline-flex items-center gap-2 rounded-full glass-chip px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-brand animate-sheet-in">
+<svg aria-hidden="true" class="lucide lucide-sparkles h-3 w-3" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path>
+<path d="M20 2v4"></path>
+<path d="M22 4h-4"></path>
+<circle cx="4" cy="20" r="2"></circle></svg>Made in India
+          </div>
+<h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-balance animate-fade-up mt-3">
+            Bollywood &amp; Indian Cinema
+          </h1>
+<p class="mt-3 max-w-2xl text-sm sm:text-base leading-relaxed text-muted-foreground animate-fade-up">
+            Latest Hindi blockbusters, evergreen classics, web series and South
+            Indian hits. Free HD streaming, no login.
+          </p>
+</div>
+<div class="mt-10 space-y-12">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                Trending Bollywood This Year
+              </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+<div class="min-h-[200px]">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  All Time Blockbusters
+                </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div class="min-h-[200px]">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  Coming Soon in Bollywood
+                </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div class="min-h-[200px]">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  Top Rated Hindi Films
+                </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div class="min-h-[200px]">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  Golden Era Classics
+                </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div class="min-h-[200px]">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  Hindi Web Series &amp; TV
+                </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div class="min-h-[200px]">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  Bollywood Action
+                </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div class="min-h-[200px]">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  Bollywood Romance
+                </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div class="min-h-[200px]">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  South Indian Cinema
+                </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<section class="mx-auto max-w-7xl px-4 sm:px-6">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight mb-3 sm:mb-4">
+              Popular in India Right Now
+            </h2>
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 sm:gap-6">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+</div>
+</section>
+</div>
+<section class="mx-auto max-w-4xl px-4 sm:px-6 pt-6 pb-4">
+<div class="rounded-3xl glass-panel p-5 sm:p-7">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+              About IMDbPlay free streaming
+            </h2>
+<p class="mt-2 text-sm leading-relaxed text-muted-foreground">
+              IMDbPlay is a free movie and web series streaming site where you
+              can watch the latest Bollywood, Hollywood, Hindi dubbed South
+              Indian films, TV serials and web series in HD. There is no sign
+              up, no subscription and no app install. Every title plays through
+              multiple servers with automatic failover, so if one server is slow
+              you can switch in one tap. People usually land here looking for a
+              free Netflix alternative, a NetMirror alternative, or a simple way
+              to watch a new release without paying for several subscriptions.
+            </p>
+<div class="mt-5 space-y-2" data-orientation="vertical">
+<div class="rounded-2xl glass-chip px-4 transition-colors data-[state=open]:bg-(--chip-bg-hover)" data-orientation="vertical" data-state="closed">
+<h3 class="flex" data-orientation="vertical" data-state="closed">
+<button aria-controls="radix-_R_9e9aq_" aria-expanded="false" class="flex flex-1 items-center justify-between gap-3 py-3.5 cursor-pointer transition-all hover:text-brand [&amp;[data-state=open]&gt;svg]:rotate-180 text-left text-sm font-medium" data-orientation="vertical" data-radix-collection-item="" data-state="closed" id="radix-_R_1e9aq_" type="button">
+                    What is the difference between the IMDbPlay Extension and
+                    IMDbPlay Web?<svg aria-hidden="true" class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m6 9 6 6 6-6"></path>
+</svg>
+</button>
+</h3>
+<div aria-labelledby="radix-_R_1e9aq_" class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down" data-orientation="vertical" data-state="closed" hidden="" id="radix-_R_9e9aq_" role="region" style="
+                    --radix-accordion-content-height: var(
+                      --radix-collapsible-content-height
+                    );
+                    --radix-accordion-content-width: var(
+                      --radix-collapsible-content-width
+                    );
+                  "></div>
+</div>
+<div class="rounded-2xl glass-chip px-4 transition-colors data-[state=open]:bg-(--chip-bg-hover)" data-orientation="vertical" data-state="closed">
+<h3 class="flex" data-orientation="vertical" data-state="closed">
+<button aria-controls="radix-_R_ae9aq_" aria-expanded="false" class="flex flex-1 items-center justify-between gap-3 py-3.5 cursor-pointer transition-all hover:text-brand [&amp;[data-state=open]&gt;svg]:rotate-180 text-left text-sm font-medium" data-orientation="vertical" data-radix-collection-item="" data-state="closed" id="radix-_R_2e9aq_" type="button">
+                    Is IMDbPlay paid, or is any subscription required?<svg aria-hidden="true" class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m6 9 6 6 6-6"></path>
+</svg>
+</button>
+</h3>
+<div aria-labelledby="radix-_R_2e9aq_" class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down" data-orientation="vertical" data-state="closed" hidden="" id="radix-_R_ae9aq_" role="region" style="
+                    --radix-accordion-content-height: var(
+                      --radix-collapsible-content-height
+                    );
+                    --radix-accordion-content-width: var(
+                      --radix-collapsible-content-width
+                    );
+                  "></div>
+</div>
+<div class="rounded-2xl glass-chip px-4 transition-colors data-[state=open]:bg-(--chip-bg-hover)" data-orientation="vertical" data-state="closed">
+<h3 class="flex" data-orientation="vertical" data-state="closed">
+<button aria-controls="radix-_R_be9aq_" aria-expanded="false" class="flex flex-1 items-center justify-between gap-3 py-3.5 cursor-pointer transition-all hover:text-brand [&amp;[data-state=open]&gt;svg]:rotate-180 text-left text-sm font-medium" data-orientation="vertical" data-radix-collection-item="" data-state="closed" id="radix-_R_3e9aq_" type="button">
+                    Can I save movies to watch later or download for offline
+                    use?<svg aria-hidden="true" class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m6 9 6 6 6-6"></path>
+</svg>
+</button>
+</h3>
+<div aria-labelledby="radix-_R_3e9aq_" class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down" data-orientation="vertical" data-state="closed" hidden="" id="radix-_R_be9aq_" role="region" style="
+                    --radix-accordion-content-height: var(
+                      --radix-collapsible-content-height
+                    );
+                    --radix-accordion-content-width: var(
+                      --radix-collapsible-content-width
+                    );
+                  "></div>
+</div>
+<div class="rounded-2xl glass-chip px-4 transition-colors data-[state=open]:bg-(--chip-bg-hover)" data-orientation="vertical" data-state="closed">
+<h3 class="flex" data-orientation="vertical" data-state="closed">
+<button aria-controls="radix-_R_ce9aq_" aria-expanded="false" class="flex flex-1 items-center justify-between gap-3 py-3.5 cursor-pointer transition-all hover:text-brand [&amp;[data-state=open]&gt;svg]:rotate-180 text-left text-sm font-medium" data-orientation="vertical" data-radix-collection-item="" data-state="closed" id="radix-_R_4e9aq_" type="button">
+                    What should I do if a movie or show is not found?<svg aria-hidden="true" class="lucide lucide-chevron-down h-4 w-4 shrink-0 text-muted-foreground transition-transform duration-200" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m6 9 6 6 6-6"></path>
+</svg>
+</button>
+</h3>
+<div aria-labelledby="radix-_R_4e9aq_" class="overflow-hidden text-sm data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down" data-orientation="vertical" data-state="closed" hidden="" id="radix-_R_ce9aq_" role="region" style="
+                    --radix-accordion-content-height: var(
+                      --radix-collapsible-content-height
+                    );
+                    --radix-accordion-content-width: var(
+                      --radix-collapsible-content-width
+                    );
+                  "></div>
+</div>
+</div>
+<div class="mt-5 flex flex-wrap gap-2 text-xs [&amp;&gt;a]:rounded-full [&amp;&gt;a]:glass-chip [&amp;&gt;a]:px-3 [&amp;&gt;a]:py-1.5 [&amp;&gt;a]:font-medium [&amp;&gt;a]:text-muted-foreground">
+<a class="hover:text-foreground" href="about.html">About and disclaimer</a><a class="hover:text-foreground" href="request.html">Request a movie</a><a class="hover:text-foreground" href="movies.html">Movies</a><a class="hover:text-foreground" href="tv.html">TV shows</a><a aria-current="page" class="hover:text-foreground active" data-status="active" href="bollywood.html">Bollywood</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="mt-24 px-3 sm:px-6 md:pb-8 pb-dock">
+<div class="relative mx-auto max-w-7xl overflow-hidden rounded-[2rem] glass-panel">
+<a class="group flex flex-col gap-3 border-b border-border/60 px-6 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-8" href="support.html"><span class="flex items-center gap-3"><span class="grid h-8 w-8 place-items-center rounded-xl bg-brand/15 text-brand"><svg aria-hidden="true" class="lucide lucide-megaphone h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"></path>
+<path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14"></path>
+<path d="M8 6v8"></path></svg></span><span class="text-sm"><span class="font-semibold">Your brand here.</span>
+<span class="text-muted-foreground">Sponsor IMDbPlay and reach lakhs of viewers.</span></span></span><span class="inline-flex w-fit items-center gap-1.5 rounded-full bg-brand px-3.5 py-1.5 text-xs font-semibold text-brand-foreground transition group-hover:opacity-90"><svg aria-hidden="true" class="lucide lucide-heart h-3.5 w-3.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"></path>
+</svg>
+              Support or sponsor</span></a>
+<div class="grid gap-7 px-6 py-7 sm:px-8 md:grid-cols-[1.3fr_1fr_1fr] md:gap-8">
+<div class="flex flex-col items-center text-center md:items-start md:text-left">
+<a class="inline-flex items-center gap-2.5" href="index.html"><img alt="IMDB Play" class="h-9 w-9 rounded-xl ring-1 ring-border" height="36" loading="lazy" src="icon-96.png" width="36"/><span class="font-semibold tracking-tight">IMDB <span class="text-brand">Play</span></span></a>
+<p class="mt-3 max-w-xs text-sm text-muted-foreground">
+                Free movies and shows. No login, no subscription.
+              </p>
+<div class="mt-4"></div>
+</div>
+<nav aria-label="Help" class="text-center md:text-left">
+<div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+                Help
+              </div>
+<ul class="mt-3 flex flex-wrap justify-center gap-2 md:justify-start">
+<li>
+<a class="inline-flex rounded-full glass-chip px-3 py-1.5 text-sm text-foreground/80 transition hover:text-foreground" href="about.html">About</a>
+</li>
+<li>
+<a class="inline-flex rounded-full glass-chip px-3 py-1.5 text-sm text-foreground/80 transition hover:text-foreground" href="request.html">Request</a>
+</li>
+<li>
+<a class="inline-flex rounded-full glass-chip px-3 py-1.5 text-sm text-foreground/80 transition hover:text-foreground" href="support.html">Support us</a>
+</li>
+<li>
+<a class="inline-flex rounded-full glass-chip px-3 py-1.5 text-sm text-foreground/80 transition hover:text-foreground" href="dmca.html">DMCA</a>
+</li>
+<li>
+<a class="inline-flex rounded-full glass-chip px-3 py-1.5 text-sm text-foreground/80 transition hover:text-foreground" href="about.html#privacy">Privacy &amp; Terms</a>
+</li>
+</ul>
+</nav>
+<div class="text-center md:text-left">
+<div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+                Get the extension
+              </div>
+<div class="mx-auto mt-3 grid max-w-xs grid-cols-2 gap-2 md:mx-0">
+<a class="flex items-center justify-center gap-2 rounded-xl glass-chip px-3 py-2 text-sm font-medium hover-lift md:justify-start" href="https://github.com/cu-sanjay/IMDbPlay#installation" rel="noopener noreferrer" target="_blank"><svg class="h-4 w-4 text-browser-chrome" fill="currentColor" height="1em" stroke="currentColor" stroke-width="0" viewbox="0 0 512 512" width="1em" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 256C0 209.4 12.47 165.6 34.27 127.1L144.1 318.3C166 357.5 207.9 384 256 384C270.3 384 283.1 381.7 296.8 377.4L220.5 509.6C95.9 492.3 0 385.3 0 256zM365.1 321.6C377.4 302.4 384 279.1 384 256C384 217.8 367.2 183.5 340.7 160H493.4C505.4 189.6 512 222.1 512 256C512 397.4 397.4 511.1 256 512L365.1 321.6zM477.8 128H256C193.1 128 142.3 172.1 130.5 230.7L54.19 98.47C101 38.53 174 0 256 0C350.8 0 433.5 51.48 477.8 128V128zM168 256C168 207.4 207.4 168 256 168C304.6 168 344 207.4 344 256C344 304.6 304.6 344 256 344C207.4 344 168 304.6 168 256z"></path></svg>Chrome</a><a class="flex items-center justify-center gap-2 rounded-xl glass-chip px-3 py-2 text-sm font-medium hover-lift md:justify-start" href="https://addons.mozilla.org/en-US/firefox/addon/imdb-play/" rel="noopener noreferrer" target="_blank"><svg class="h-4 w-4 text-browser-firefox" fill="currentColor" height="1em" stroke="currentColor" stroke-width="0" viewbox="0 0 512 512" width="1em" xmlns="http://www.w3.org/2000/svg">
+<path d="M130.22 127.548C130.38 127.558 130.3 127.558 130.22 127.548V127.548ZM481.64 172.898C471.03 147.398 449.56 119.898 432.7 111.168C446.42 138.058 454.37 165.048 457.4 185.168C457.405 185.306 457.422 185.443 457.45 185.578C429.87 116.828 383.098 89.1089 344.9 28.7479C329.908 5.05792 333.976 3.51792 331.82 4.08792L331.7 4.15792C284.99 30.1109 256.365 82.5289 249.12 126.898C232.503 127.771 216.219 131.895 201.19 139.035C199.838 139.649 198.736 140.706 198.066 142.031C197.396 143.356 197.199 144.87 197.506 146.323C197.7 147.162 198.068 147.951 198.586 148.639C199.103 149.327 199.76 149.899 200.512 150.318C201.264 150.737 202.096 150.993 202.954 151.071C203.811 151.148 204.676 151.045 205.491 150.768L206.011 150.558C221.511 143.255 238.408 139.393 255.541 139.238C318.369 138.669 352.698 183.262 363.161 201.528C350.161 192.378 326.811 183.338 304.341 187.248C392.081 231.108 368.541 381.784 246.951 376.448C187.487 373.838 149.881 325.467 146.421 285.648C146.421 285.648 157.671 243.698 227.041 243.698C234.541 243.698 255.971 222.778 256.371 216.698C256.281 214.698 213.836 197.822 197.281 181.518C188.434 172.805 184.229 168.611 180.511 165.458C178.499 163.75 176.392 162.158 174.201 160.688C168.638 141.231 168.399 120.638 173.51 101.058C148.45 112.468 128.96 130.508 114.8 146.428H114.68C105.01 134.178 105.68 93.7779 106.25 85.3479C106.13 84.8179 99.022 89.0159 98.1 89.6579C89.5342 95.7103 81.5528 102.55 74.26 110.088C57.969 126.688 30.128 160.242 18.76 211.318C14.224 231.701 12 255.739 12 263.618C12 398.318 121.21 507.508 255.92 507.508C376.56 507.508 478.939 420.281 496.35 304.888C507.922 228.192 481.64 173.82 481.64 172.898Z"></path></svg>Firefox</a><a class="flex items-center justify-center gap-2 rounded-xl glass-chip px-3 py-2 text-sm font-medium hover-lift md:justify-start" href="https://microsoftedge.microsoft.com/addons/detail/stream-movies-for-free-/plpglblclokedhebmdgnaajnmdipindi" rel="noopener noreferrer" target="_blank"><svg class="h-4 w-4 text-browser-edge" fill="currentColor" height="1em" stroke="currentColor" stroke-width="0" viewbox="0 0 512 512" width="1em" xmlns="http://www.w3.org/2000/svg">
+<path d="M120.1 37.44C161.1 12.23 207.7-.7753 255 .0016C423 .0016 512 123.8 512 219.5C511.9 252.2 499 283.4 476.1 306.7C453.2 329.9 422.1 343.2 389.4 343.7C314.2 343.7 297.9 320.6 297.9 311.7C297.9 307.9 299.1 305.5 302.7 302.3L303.7 301.1L304.1 299.5C314.6 288 320 273.3 320 257.9C320 179.2 237.8 115.2 136 115.2C98.46 114.9 61.46 124.1 28.48 142.1C55.48 84.58 111.2 44.5 119.8 38.28C120.6 37.73 120.1 37.44 120.1 37.44V37.44zM135.7 355.5C134.3 385.5 140.3 415.5 152.1 442.7C165.7 469.1 184.8 493.7 208.6 512C149.1 500.5 97.11 468.1 59.2 422.7C21.12 376.3 0 318.4 0 257.9C0 206.7 62.4 163.5 136 163.5C172.6 162.9 208.4 174.4 237.8 196.2L234.2 197.4C182.7 215 135.7 288.1 135.7 355.5V355.5zM469.8 400L469.1 400.1C457.3 418.9 443.2 435.2 426.9 449.6C396.1 477.6 358.8 495.1 318.1 499.5C299.5 499.8 281.3 496.3 264.3 488.1C238.7 477.8 217.2 458.1 202.7 435.1C188.3 411.2 181.6 383.4 183.7 355.5C183.1 335.4 189.1 315.2 198.7 297.3C212.6 330.4 236.2 358.6 266.3 378.1C296.4 397.6 331.8 407.6 367.7 406.7C398.7 407 429.8 400 457.9 386.2L459.8 385.3C463.7 383 467.5 381.4 471.4 385.3C475.9 390.2 473.2 394.5 470.2 399.3C470 399.5 469.9 399.8 469.8 400V400z"></path></svg>Edge</a><a class="flex items-center justify-center gap-2 rounded-xl glass-chip px-3 py-2 text-sm font-medium hover-lift md:justify-start" href="https://github.com/cu-sanjay/IMDbPlay" rel="noopener noreferrer" target="_blank"><svg class="h-4 w-4 text-browser-github" fill="currentColor" height="1em" stroke="currentColor" stroke-width="0" viewbox="0 0 496 512" width="1em" xmlns="http://www.w3.org/2000/svg">
+<path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"></path></svg>GitHub</a>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-center gap-2 border-t border-border/60 px-6 py-4 text-center text-xs text-muted-foreground sm:px-8 md:flex-row md:justify-between md:text-left">
+<p class="max-w-3xl leading-relaxed">
+              ©
+              <!-- -->2026<!-- -->
+              IMDB Play. We do not host any files; all streams come from third
+              party providers. Rights holders: use our<!-- -->
+<a class="font-medium text-foreground hover:text-brand" href="dmca.html">DMCA page</a>
+<!-- -->or<!-- -->
+<a class="font-medium text-foreground hover:text-brand" href="mailto:support@imdbplay.tech">support@imdbplay.tech</a>.
+            </p>
+<span class="shrink-0">Built by<!-- -->
+<a class="font-medium text-foreground hover:text-brand" href="https://github.com/cu-sanjay/IMDbPlay" rel="noopener noreferrer" target="_blank">Sannjay</a></span>
+</div>
+</div>
+</footer>
+</div>
+<script>
+      (function (a, f) {
+        let l;
+        try {
+          l = JSON.parse(sessionStorage.getItem(a) || "{}");
+        } catch {
+          return;
+        }
+        const n = l?.[f || history.state?.__TSR_key];
+        let c = !1;
+        for (const t in n) {
+          const e = n[t],
+            o = e?.scrollX,
+            s = e?.scrollY;
+          if (Number.isFinite(o) && Number.isFinite(s)) {
+            if (t === "window") (scrollTo(o, s), (c = !0));
+            else if (t)
+              try {
+                const r = document.querySelector(t);
+                r && ((r.scrollLeft = o), (r.scrollTop = s));
+              } catch {}
+          }
+        }
+        if (c) return;
+        const i = location.hash.slice(1);
+        if (i) {
+          const t = history.state?.__hashScrollIntoViewOptions ?? !0;
+          if (t) {
+            const e = document.getElementById(i);
+            e && e.scrollIntoView(t);
+          }
+          return;
+        }
+        scrollTo(0, 0);
+      })("tsr-scroll-restoration-v1_3");
+      document.currentScript.remove();
+    </script>
+<!--/$-->
+<section aria-atomic="false" aria-label="Notifications alt+T" aria-live="polite" aria-relevant="additions text" tabindex="-1"></section>
+<script data-tsr-stream-part="">
+      (self.$R = self.$R || {})["tsr"] = [];
+      self.$_TSR = {
+        h() {
+          ((this.hydrated = !0), this.c());
+        },
+        e() {
+          ((this.streamEnded = !0), this.c());
+        },
+        c() {
+          this.hydrated &&
+            this.streamEnded &&
+            (delete self.$_TSR, delete self.$R.tsr);
+        },
+        p(e) {
+          this.initialized ? e() : this.buffer.push(e);
+        },
+        buffer: [],
+      };
+      $_TSR.router = (($R) =>
+        ($R[0] = {
+          manifest: ($R[1] = {
+            routes: ($R[2] = {
+              __root__: ($R[3] = {
+                preloads: ($R[4] = [
+                  "/assets/index-Bm3Ynoxw.js",
+                  "/assets/useSelector-Arju1Fqk.js",
+                  "/assets/footer-CsWNUCO3.js",
+                  "/assets/root-CDpNo7ef.js",
+                  "/assets/firebase-CLTNYJaH.js",
+                  "/assets/tmdb-xYjEm1g-.js",
+                ]),
+                scripts: ($R[5] = [
+                  ($R[6] = {
+                    attrs: ($R[7] = {
+                      type: "module",
+                      async: !0,
+                      src: "/assets/index-Bm3Ynoxw.js",
+                    }),
+                  }),
+                ]),
+              }),
+              "/bollywood": ($R[8] = {
+                preloads: ($R[9] = [
+                  "/assets/bollywood-DAoDML0O.js",
+                  "/assets/seo-content-DO8e_ssh.js",
+                  "/assets/useQuery-fu1fQfhM.js",
+                  "/assets/media-row-B-p01Bsx.js",
+                  "/assets/genre-bar-453Kxwzo.js",
+                  "/assets/lazy-media-row-CX_zopGE.js",
+                  "/assets/page-header-BLPAznfu.js",
+                  "/assets/poster-card-CJ4i30rc.js",
+                ]),
+              }),
+            }),
+          }),
+          matches: ($R[10] = [
+            ($R[11] = {
+              i: "__root__ ",
+              u: 1796980069228,
+              s: "success",
+              ssr: !0,
+            }),
+            ($R[12] = {
+              i: " bollywood bollywood",
+              u: 1796980069228,
+              s: "success",
+              ssr: !0,
+            }),
+          ]),
+        }))($R["tsr"]);
+      $_TSR.e();
+      {
+        let s = document.currentScript,
+          p;
+        while (
+          (p = s.previousElementSibling) &&
+          p.hasAttribute("data-tsr-stream-part")
+        )
+          p.remove();
+        s.remove();
+      }
+    </script>
+<script async="" src="assets/index-Bm3Ynoxw.js" type="module"></script>
+<script>
+      document.currentScript.remove(); /*$tsr-stream-boundary*/
+    </script>
+<script>
+      (function () {
+        function c() {
+          var b =
+            a.contentDocument || (a.contentWindow && a.contentWindow.document);
+          if (b) {
+            var d = b.createElement("script");
+            d.innerHTML =
+              "window.__CF$cv$params={r:'a68357589fa1a60e',t:'MTc5Njk4MDA2OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a68357589fa1a60e',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";
+            b.getElementsByTagName("head")[0].appendChild(d);
+          }
+        }
+        if (document.body) {
+          var a = document.createElement("iframe");
+          a.height = 1;
+          a.width = 1;
+          a.style.position = "absolute";
+          a.style.top = 0;
+          a.style.left = 0;
+          a.style.border = "none";
+          a.style.visibility = "hidden";
+          document.body.appendChild(a);
+          if ("loading" !== document.readyState) c();
+          else if (window.addEventListener)
+            document.addEventListener("DOMContentLoaded", c);
+          else {
+            var e = document.onreadystatechange || function () {};
+            document.onreadystatechange = function (b) {
+              e(b);
+              "loading" !== document.readyState &&
+                ((document.onreadystatechange = e), c());
+            };
+          }
+        }
+      })();
+    </script>
+</body>
+</html>

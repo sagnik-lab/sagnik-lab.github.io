@@ -1,0 +1,2027 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<base href="/imdbplay/"/>
+<script>
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var requested = params.get("__gh_route");
+        if (requested) history.replaceState(null, "", requested);
+        var base = "/imdbplay";
+        var path = window.location.pathname;
+        if (path.indexOf(base + "/") !== 0 && path !== base && path !== base + "/") return;
+        var relative = path.slice(base.length);
+        if (/\.html$/i.test(relative)) {
+          relative = relative.replace(/\.html$/i, "");
+          if (relative === "/index") relative = "/";
+          relative = relative.replace(/^\/platforms\//, "/platform/");
+          history.replaceState(null, "", base + (relative || "/") + window.location.search + window.location.hash);
+        }
+      })();
+    </script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<link as="image" href="https://sagnik-lab.github.io/imdbplay/icon-96.png" rel="preload"/>
+<link data-precedence="default" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link data-precedence="default" href="assets/styles-Dm38Dmp9.css" rel="stylesheet"/>
+<title>
+      IMDbPlay | Watch Free Movies, TV Shows &amp; Web Series Online in HD
+    </title>
+<meta content="#0B0B10" name="theme-color"/>
+<meta content="IMDB Play" name="application-name"/>
+<meta content="IMDB Play" name="apple-mobile-web-app-title"/>
+<meta content="IMDB Play" name="author"/>
+<meta content="IMDB Play" property="og:site_name"/>
+<meta content="@imdbplay" name="twitter:site"/>
+<meta content="xHgltN5eFvdV-XEOtg46GqJXo7OREl5ATyyghDHPydU" name="google-site-verification"/>
+<meta content="B94CCCC181BCFE826DDD61CEED08959B" name="msvalidate.01"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
+<meta content="Stream the latest blockbusters, Hollywood movies, South Indian Hindi dubbed hits and web series free in HD on IMDbPlay. Zero sign-up, fast multi-server playback." name="description"/>
+<meta content="free movies, watch movies free, 123movies, 123movies free, movies online free, free streaming, free streaming sites, watch bollywood movies, watch bollywood movies online free, full movies free online, watch movies online free, free movie streaming, watch web series free, netflix alternative, free netflix, watch netflix movies free, watch amazon prime free, netmirror, netmirror free, netmirror alternative, imdb play, imdbplay, imdb player, play imdb, telegram movies free, watch new episode free, watch kapil sharma show free, hindi dubbed movies free, bollywood movies online, south indian hindi dubbed" name="keywords"/>
+<meta content="IMDbPlay | Watch Free Movies, TV Shows &amp; Web Series Online in HD" property="og:title"/>
+<meta content="Free HD streaming for movies, TV shows and web series. Multiple servers, zero login, daily updates." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://sagnik-lab.github.io/imdbplay/og-cover.jpg" property="og:image"/>
+<meta content="https://sagnik-lab.github.io/imdbplay/og-cover.jpg" property="og:image:secure_url"/>
+<meta content="image/jpeg" property="og:image:type"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="IMDbPlay - Watch Movies &amp; TV Shows Free" property="og:image:alt"/>
+<meta content="https://sagnik-lab.github.io/imdbplay/" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://sagnik-lab.github.io/imdbplay/og-cover.jpg" name="twitter:image"/>
+<meta content="IMDbPlay | Free Movie &amp; TV Streaming" name="twitter:title"/>
+<meta content="Watch movies and web series free in HD. No login, multiple servers." name="twitter:description"/>
+<link href="assets/index-Bm3Ynoxw.js" rel="modulepreload"/>
+<link href="assets/useSelector-Arju1Fqk.js" rel="modulepreload"/>
+<link href="assets/footer-CsWNUCO3.js" rel="modulepreload"/>
+<link href="assets/root-CDpNo7ef.js" rel="modulepreload"/>
+<link href="assets/firebase-CLTNYJaH.js" rel="modulepreload"/>
+<link href="assets/tmdb-xYjEm1g-.js" rel="modulepreload"/>
+<link href="assets/routes-EvRLmI5T.js" rel="modulepreload"/>
+<link href="assets/useQueries-26vsy7vM.js" rel="modulepreload"/>
+<link href="assets/useQuery-fu1fQfhM.js" rel="modulepreload"/>
+<link href="assets/media-row-B-p01Bsx.js" rel="modulepreload"/>
+<link href="assets/info-DSle47zb.js" rel="modulepreload"/>
+<link href="assets/play-CdyOTbk3.js" rel="modulepreload"/>
+<link href="assets/star-MvmHLno1.js" rel="modulepreload"/>
+<link href="assets/lazy-media-row-CX_zopGE.js" rel="modulepreload"/>
+<link href="assets/library-row-ktDKaLxK.js" rel="modulepreload"/>
+<link href="assets/library-DrB0rUkv.js" rel="modulepreload"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://image.tmdb.org" rel="preconnect"/>
+<link href="https://api.themoviedb.org" rel="preconnect"/>
+<link href="https://image.tmdb.org" rel="dns-prefetch"/>
+
+
+
+
+<link href="https://sagnik-lab.github.io/imdbplay/" rel="canonical"/>
+<link as="image" fetchpriority="high" href="https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg" imagesizes="100vw" imagesrcset="https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg 780w, https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg 1280w" rel="preload"/>
+<script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "IMDbPlay",
+        "alternateName": [
+          "IMDB Play",
+          "IMDb Play",
+          "imdbplay.tech",
+          "IMDbPlayer"
+        ],
+        "url": "https://sagnik-lab.github.io/imdbplay/",
+        "description": "Watch free movies, TV shows and web series online in HD with multi server playback.",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://sagnik-lab.github.io/imdbplay/search?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+<script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "IMDbPlay",
+        "url": "https://sagnik-lab.github.io/imdbplay",
+        "logo": "https://sagnik-lab.github.io/imdbplay/og-cover.jpg",
+        "sameAs": ["https://github.com/imdbplay", "https://x.com/@imdbplay"]
+      }
+    </script>
+<script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the difference between the IMDbPlay Extension and IMDbPlay Web?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The IMDbPlay Extension is built for laptops and desktops, currently features 1 streaming source, and supports English content, with more sources expanding soon. The IMDbPlay Web platform is accessible anywhere on any device, offering over 10 high speed streaming servers, multi language audio support, and effortless content discovery across multiple mirrors."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is IMDbPlay paid, or is any subscription required?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "IMDbPlay is 100 percent completely free with zero subscription or registration required. All popup ads or redirects you may encounter come directly from third party movie stream providers, not from IMDbPlay or its owners. We strongly recommend using reputable ad blockers and redirect blockers. Never click on redirect ad links."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I save movies to watch later or download for offline use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can save any movie or show to your personal Wishlist without logging in, it automatically saves in your browser storage. Regarding downloads, only select third party servers currently support offline downloads. A dedicated download engine is on our roadmap, but technical challenges with file compression and data saving conversions mean it will not be available immediately. We are actively working on it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I do if a movie or show is not found?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Head over to our Request page. You can drop your movie or show request, report broken links, or leave feedback. Things might feel a bit messy during the initial rollout, but we are striving daily to give you the ultimate free streaming experience in one place."
+            }
+          }
+        ]
+      }
+    </script>
+<script>
+      (function () {
+        var p = window.location.pathname;
+        if (/\/index\.html$/i.test(p)) {
+          window.location.replace(
+            p.replace(/index\.html$/i, "") +
+              window.location.search +
+              window.location.hash,
+          );
+        }
+      })();
+    </script>
+<link href="https://sagnik-lab.github.io/imdbplay/favicon.ico" rel="icon"/><link href="https://sagnik-lab.github.io/imdbplay/icon.png" rel="icon"/><link href="https://sagnik-lab.github.io/imdbplay/icon.png" rel="shortcut icon"/><link href="https://sagnik-lab.github.io/imdbplay/apple-touch-icon.png" rel="apple-touch-icon"/></head>
+<body>
+<!--$-->
+<div class="min-h-screen">
+<header class="fixed inset-x-0 top-0 z-50 pointer-events-none">
+<div class="hidden md:flex justify-center pt-4 px-4">
+<div class="pointer-events-auto relative flex w-full max-w-5xl items-center gap-1 rounded-full glass-sheet p-1.5 animate-sheet-in">
+<a aria-current="page" class="flex items-center gap-2.5 pl-2 pr-3 active" data-status="active" href="index.html"><img alt="IMDB Play" class="h-8 w-8 rounded-full object-cover ring-1 ring-white/15" src="icon-96.png"/><span class="font-semibold tracking-tight">IMDB <span class="text-brand">Play</span></span></a>
+<nav class="flex items-center gap-0.5 rounded-full bg-(--chip-bg) p-1">
+<a aria-current="page" class="rounded-full px-4 py-1.5 text-sm font-medium transition-all duration-200 bg-foreground text-background shadow-sm active" data-status="active" href="index.html">Home</a><a class="rounded-full px-4 py-1.5 text-sm font-medium transition-all duration-200 text-muted-foreground hover:text-foreground hover:bg-(--chip-bg-hover)" href="movies.html">Movies</a><a class="rounded-full px-4 py-1.5 text-sm font-medium transition-all duration-200 text-muted-foreground hover:text-foreground hover:bg-(--chip-bg-hover)" href="tv.html">TV</a><a class="rounded-full px-4 py-1.5 text-sm font-medium transition-all duration-200 text-muted-foreground hover:text-foreground hover:bg-(--chip-bg-hover)" href="bollywood.html">Bollywood</a>
+</nav>
+<form class="ml-auto flex-1 max-w-xs">
+<div class="relative">
+<svg aria-hidden="true" class="lucide lucide-search pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m21 21-4.34-4.34"></path>
+<circle cx="11" cy="11" r="8"></circle></svg><input class="h-9 w-full rounded-full glass-chip pl-10 pr-4 text-sm outline-none placeholder:text-muted-foreground focus:border-brand/50 focus:ring-2 focus:ring-brand/25" placeholder="Search films, shows, actors" type="search" value=""/>
+</div>
+</form>
+<a class="flex h-9 items-center gap-1.5 rounded-full px-4 text-sm font-medium press glass-chip" href="watchlist.html"><svg aria-hidden="true" class="lucide lucide-heart h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"></path>
+</svg>
+              My List</a><button aria-expanded="false" aria-label="Settings" class="grid h-9 w-9 place-items-center rounded-full glass-chip press">
+<svg aria-hidden="true" class="lucide lucide-settings h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"></path>
+<circle cx="12" cy="12" r="3"></circle>
+</svg>
+</button>
+</div>
+</div>
+<div class="md:hidden px-3 pt-3">
+<div class="pointer-events-auto relative flex items-start justify-between gap-2">
+<a aria-current="page" class="flex h-11 items-center gap-2 rounded-full glass-sheet pl-1.5 pr-4 animate-sheet-in active" data-status="active" href="index.html"><img alt="IMDB Play" class="h-8 w-8 rounded-full object-cover ring-1 ring-white/15" src="icon-96.png"/><span class="text-sm font-semibold tracking-tight">IMDB <span class="text-brand">Play</span></span></a>
+<div class="relative flex items-center gap-1 rounded-full glass-sheet p-1 animate-sheet-in">
+<button aria-expanded="false" aria-label="Search" class="grid h-9 w-9 place-items-center rounded-full glass-chip press">
+<svg aria-hidden="true" class="lucide lucide-search h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m21 21-4.34-4.34"></path>
+<circle cx="11" cy="11" r="8"></circle>
+</svg></button><button aria-expanded="false" aria-label="Settings" class="grid h-9 w-9 place-items-center rounded-full glass-chip press">
+<svg aria-hidden="true" class="lucide lucide-settings h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"></path>
+<circle cx="12" cy="12" r="3"></circle>
+</svg>
+</button>
+</div>
+</div>
+</div>
+</header>
+<nav aria-label="Primary" class="md:hidden fixed inset-x-0 bottom-0 z-50 pointer-events-none px-3 pb-[max(env(safe-area-inset-bottom),0.75rem)]">
+<div class="pointer-events-auto mx-auto flex max-w-md items-center justify-between gap-1 rounded-full glass-sheet p-1.5 animate-dock-in">
+<a aria-current="page" aria-label="Home" class="flex h-11 items-center justify-center gap-1.5 rounded-full text-sm font-medium transition-all duration-300 press flex-[1.6] bg-foreground text-background shadow-sm px-3 active" data-status="active" href="index.html"><svg aria-hidden="true" class="lucide lucide-house h-[18px] w-[18px] shrink-0" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+<path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg><span class="truncate text-[13px]">Home</span></a><a aria-label="Movies" class="flex h-11 items-center justify-center gap-1.5 rounded-full text-sm font-medium transition-all duration-300 press flex-1 text-muted-foreground hover:text-foreground" href="movies.html"><svg aria-hidden="true" class="lucide lucide-film h-[18px] w-[18px] shrink-0" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<rect height="18" rx="2" width="18" x="3" y="3"></rect>
+<path d="M7 3v18"></path>
+<path d="M3 7.5h4"></path>
+<path d="M3 12h18"></path>
+<path d="M3 16.5h4"></path>
+<path d="M17 3v18"></path>
+<path d="M17 7.5h4"></path>
+<path d="M17 16.5h4"></path></svg></a><a aria-label="TV" class="flex h-11 items-center justify-center gap-1.5 rounded-full text-sm font-medium transition-all duration-300 press flex-1 text-muted-foreground hover:text-foreground" href="tv.html"><svg aria-hidden="true" class="lucide lucide-tv h-[18px] w-[18px] shrink-0" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m17 2-5 5-5-5"></path>
+<rect height="15" rx="2" width="20" x="2" y="7"></rect></svg></a><a aria-label="Bollywood" class="flex h-11 items-center justify-center gap-1.5 rounded-full text-sm font-medium transition-all duration-300 press flex-1 text-muted-foreground hover:text-foreground" href="bollywood.html"><svg aria-hidden="true" class="lucide lucide-sparkles h-[18px] w-[18px] shrink-0" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path>
+<path d="M20 2v4"></path>
+<path d="M22 4h-4"></path>
+<circle cx="4" cy="20" r="2"></circle></svg></a><a aria-label="My List" class="flex h-11 items-center justify-center gap-1.5 rounded-full text-sm font-medium transition-all duration-300 press flex-1 text-muted-foreground hover:text-foreground" href="watchlist.html"><svg aria-hidden="true" class="lucide lucide-heart h-[18px] w-[18px] shrink-0" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"></path></svg></a>
+</div>
+</nav>
+<main>
+<section class="group/hero relative isolate min-h-[92svh] sm:min-h-[88vh] w-full overflow-hidden bg-background">
+<div class="absolute inset-0 -z-20">
+<div class="absolute inset-0 transition-opacity duration-[1200ms] ease-out opacity-100">
+<img alt="" class="h-full w-full object-cover object-[center_20%] will-change-transform animate-ken-burns" decoding="async" fetchpriority="high" loading="eager" sizes="100vw" src="https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg" srcset="
+                  https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg   780w,
+                  https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg 1280w
+                "/>
+</div>
+<div class="absolute inset-0 transition-opacity duration-[1200ms] ease-out opacity-0">
+<img alt="" class="h-full w-full object-cover object-[center_20%] will-change-transform" decoding="async" fetchpriority="low" loading="lazy" sizes="100vw" src="https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg" srcset="
+                  https://image.tmdb.org/t/p/w780/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg   780w,
+                  https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg 1280w
+                "/>
+</div>
+</div>
+<div class="pointer-events-none absolute inset-0 -z-10 overflow-hidden [mask-image:linear-gradient(to_top,black_30%,transparent_78%)]">
+<img alt="" aria-hidden="true" class="h-full w-full scale-150 object-cover opacity-60 blur-3xl saturate-150" decoding="async" src="https://image.tmdb.org/t/p/w300/tXNt66khUBZcusc22INKCeGRr4l.jpg"/>
+</div>
+<div class="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-t from-background via-background/70 via-[38%] to-transparent to-[72%]"></div>
+<div class="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-r from-background/80 via-background/25 via-[45%] to-transparent to-[80%] hidden sm:block"></div>
+<div class="pointer-events-none absolute inset-x-0 top-0 -z-10 h-40 bg-gradient-to-b from-background/70 to-transparent"></div>
+<div class="pointer-events-none absolute inset-0 -z-10 opacity-[0.05] mix-blend-overlay bg-noise"></div>
+<button aria-label="Previous" class="hidden lg:grid absolute left-5 top-1/2 -translate-y-1/2 z-10 h-11 w-11 place-items-center rounded-full scrim opacity-0 transition hover:bg-black/70 group-hover/hero:opacity-100 press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-5 w-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Next" class="hidden lg:grid absolute right-5 top-1/2 -translate-y-1/2 z-10 h-11 w-11 place-items-center rounded-full scrim opacity-0 transition hover:bg-black/70 group-hover/hero:opacity-100 press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-5 w-5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+<div class="relative mx-auto flex min-h-[92svh] sm:min-h-[88vh] max-w-7xl flex-col justify-end px-4 sm:px-6 pb-10 sm:pb-14 pt-32">
+<h1 class="sr-only">
+              Watch Latest Movies, Web Series &amp; TV Shows Free in HD |
+              IMDbPlay
+            </h1>
+<div class="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+<div class="max-w-2xl animate-fade-up">
+<div class="mb-3 flex items-center gap-2 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.18em] text-brand text-shadow-hero">
+<span class="h-1.5 w-1.5 rounded-full bg-brand shadow-[0_0_12px_2px] shadow-brand/60"></span>#<!-- -->1<!-- -->
+                  Trending this week
+                </div>
+<h2 class="text-balance text-4xl sm:text-6xl lg:text-7xl font-bold tracking-[-0.02em] leading-[0.98] text-shadow-hero">
+                  Avengers: Doomsday
+                </h2>
+<div class="mt-4 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-sm text-foreground/80 text-shadow-hero">
+<span class="font-medium text-foreground">Film</span><span class="text-foreground/40">·</span><span>2026</span><span class="text-foreground/40">·</span><span class="inline-flex items-center gap-1"><svg aria-hidden="true" class="lucide lucide-star h-3.5 w-3.5 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>7.6</span><span class="text-foreground/40">·</span><span class="rounded-[4px] border border-foreground/30 px-1.5 py-px text-[10px] font-semibold tracking-wider text-foreground/80">HD</span>
+</div>
+<p class="mt-4 max-w-xl text-sm sm:text-[15px] leading-relaxed text-foreground/75 line-clamp-2 sm:line-clamp-3 text-shadow-hero">
+                  Beloved heroes from three distinct universes are set on a
+                  deadly collision course and face an existential threat unlike
+                  anything they've ever encountered.
+                </p>
+<div class="mt-6 flex flex-wrap items-center gap-2.5">
+<a class="group inline-flex h-12 items-center gap-2.5 rounded-full bg-foreground pl-5 pr-6 text-sm font-semibold text-background shadow-[0_16px_40px_-14px_rgb(0_0_0/0.8)] transition-all duration-300 hover:-translate-y-0.5 hover:brightness-95 press" href="movie/1003596.html"><svg aria-hidden="true" class="lucide lucide-play h-4 w-4 fill-current transition group-hover:translate-x-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg>Play now</a><a class="inline-flex h-12 items-center gap-2 rounded-full glass-panel px-6 text-sm font-semibold hover:bg-(--chip-bg-hover) press" href="movie/1003596.html"><svg aria-hidden="true" class="lucide lucide-info h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<circle cx="12" cy="12" r="10"></circle>
+<path d="M12 16v-4"></path>
+<path d="M12 8h.01"></path></svg>Details</a>
+</div>
+</div>
+<div class="hidden lg:flex shrink-0 items-end gap-2">
+<button aria-current="true" aria-label="Show Avengers: Doomsday" class="group/thumb relative overflow-hidden rounded-xl ring-1 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] press h-[72px] w-32 ring-white/50 shadow-[0_18px_40px_-16px_rgb(0_0_0/0.9)]">
+<img alt="" class="h-full w-full object-cover" decoding="async" loading="lazy" src="https://image.tmdb.org/t/p/w300/tXNt66khUBZcusc22INKCeGRr4l.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute inset-x-2 bottom-1.5 truncate text-left text-[10px] font-semibold text-white/90">
+                    Avengers: Doomsday
+                  </div>
+<div class="absolute inset-x-0 bottom-0 h-[3px] bg-white/20">
+<div class="h-full w-full bg-brand animate-progress" style="animation-play-state: running"></div>
+</div></button><button aria-current="false" aria-label="Show Dune: Part Three" class="group/thumb relative overflow-hidden rounded-xl ring-1 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] press h-14 w-24 ring-white/10 opacity-60 hover:opacity-100 hover:ring-white/30">
+<img alt="" class="h-full w-full object-cover" decoding="async" loading="lazy" src="https://image.tmdb.org/t/p/w300/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute inset-x-2 bottom-1.5 truncate text-left text-[10px] font-semibold text-white/90">
+                    Dune: Part Three
+                  </div></button><button aria-current="false" aria-label="Show Clayface" class="group/thumb relative overflow-hidden rounded-xl ring-1 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] press h-14 w-24 ring-white/10 opacity-60 hover:opacity-100 hover:ring-white/30">
+<img alt="" class="h-full w-full object-cover" decoding="async" loading="lazy" src="https://image.tmdb.org/t/p/w300/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute inset-x-2 bottom-1.5 truncate text-left text-[10px] font-semibold text-white/90">
+                    Clayface
+                  </div></button><button aria-current="false" aria-label="Show How to Rob a Bank" class="group/thumb relative overflow-hidden rounded-xl ring-1 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] press h-14 w-24 ring-white/10 opacity-60 hover:opacity-100 hover:ring-white/30">
+<img alt="" class="h-full w-full object-cover" decoding="async" loading="lazy" src="https://image.tmdb.org/t/p/w300/u8pxIGImNTfTFscsBuAxru7HMSF.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute inset-x-2 bottom-1.5 truncate text-left text-[10px] font-semibold text-white/90">
+                    How to Rob a Bank
+                  </div></button><button aria-current="false" aria-label="Show Wildwood" class="group/thumb relative overflow-hidden rounded-xl ring-1 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] press h-14 w-24 ring-white/10 opacity-60 hover:opacity-100 hover:ring-white/30">
+<img alt="" class="h-full w-full object-cover" decoding="async" loading="lazy" src="https://image.tmdb.org/t/p/w300/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute inset-x-2 bottom-1.5 truncate text-left text-[10px] font-semibold text-white/90">
+                    Wildwood
+                  </div></button><button aria-current="false" aria-label="Show The Man with the Bag" class="group/thumb relative overflow-hidden rounded-xl ring-1 transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] press h-14 w-24 ring-white/10 opacity-60 hover:opacity-100 hover:ring-white/30">
+<img alt="" class="h-full w-full object-cover" decoding="async" loading="lazy" src="https://image.tmdb.org/t/p/w300/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute inset-x-2 bottom-1.5 truncate text-left text-[10px] font-semibold text-white/90">
+                    The Man with the Bag
+                  </div>
+</button>
+</div>
+</div>
+<div class="mt-7 flex gap-1.5 lg:hidden">
+<button aria-label="Slide 1" class="relative h-1 flex-1 overflow-hidden rounded-full bg-white/20">
+<span class="absolute inset-0 bg-brand animate-progress" style="animation-play-state: running"></span></button><button aria-label="Slide 2" class="relative h-1 flex-1 overflow-hidden rounded-full bg-white/20"></button><button aria-label="Slide 3" class="relative h-1 flex-1 overflow-hidden rounded-full bg-white/20"></button><button aria-label="Slide 4" class="relative h-1 flex-1 overflow-hidden rounded-full bg-white/20"></button><button aria-label="Slide 5" class="relative h-1 flex-1 overflow-hidden rounded-full bg-white/20"></button><button aria-label="Slide 6" class="relative h-1 flex-1 overflow-hidden rounded-full bg-white/20"></button>
+</div>
+</div>
+</section>
+<div class="space-y-10 sm:space-y-14 py-10">
+<section class="py-2">
+<div class="mx-auto max-w-7xl px-4 sm:px-6">
+<div class="mb-4 flex items-end justify-between">
+<div>
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                    Watch by Platform
+                  </h2>
+<p class="text-xs sm:text-sm text-muted-foreground">
+                    Pick your OTT and start streaming free in HD
+                  </p>
+</div>
+<a class="hidden sm:inline-flex items-center gap-1 rounded-full glass-chip px-3.5 py-1.5 text-xs sm:text-sm font-medium text-brand press" href="platforms.html">See all platforms<svg aria-hidden="true" class="lucide lucide-chevron-right h-3.5 w-3.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path></svg></a>
+</div>
+<div class="grid grid-cols-5 gap-2 sm:gap-4">
+<a class="group flex flex-col items-center rounded-2xl sm:rounded-3xl glass-panel p-2 sm:p-4 hover-lift hover:border-brand/40" href="platform/netflix.html"><div class="grid h-10 w-10 sm:h-14 sm:w-14 place-items-center overflow-hidden rounded-xl sm:rounded-2xl bg-white/10 ring-1 ring-white/10 shadow-md transition-transform duration-300 group-hover:scale-105">
+<span class="text-sm sm:text-lg font-bold text-brand">N</span>
+</div>
+<span class="mt-2 text-[10px] sm:text-xs font-medium text-center line-clamp-1">Netflix</span></a><a class="group flex flex-col items-center rounded-2xl sm:rounded-3xl glass-panel p-2 sm:p-4 hover-lift hover:border-brand/40" href="platform/prime-video.html"><div class="grid h-10 w-10 sm:h-14 sm:w-14 place-items-center overflow-hidden rounded-xl sm:rounded-2xl bg-white/10 ring-1 ring-white/10 shadow-md transition-transform duration-300 group-hover:scale-105">
+<span class="text-sm sm:text-lg font-bold text-brand">A</span>
+</div>
+<span class="mt-2 text-[10px] sm:text-xs font-medium text-center line-clamp-1">Amazon Prime Video</span></a><a class="group flex flex-col items-center rounded-2xl sm:rounded-3xl glass-panel p-2 sm:p-4 hover-lift hover:border-brand/40" href="platform/zee5.html"><div class="grid h-10 w-10 sm:h-14 sm:w-14 place-items-center overflow-hidden rounded-xl sm:rounded-2xl bg-white/10 ring-1 ring-white/10 shadow-md transition-transform duration-300 group-hover:scale-105">
+<span class="text-sm sm:text-lg font-bold text-brand">Z</span>
+</div>
+<span class="mt-2 text-[10px] sm:text-xs font-medium text-center line-clamp-1">ZEE5</span></a><a class="group flex flex-col items-center rounded-2xl sm:rounded-3xl glass-panel p-2 sm:p-4 hover-lift hover:border-brand/40" href="platform/sonyliv.html"><div class="grid h-10 w-10 sm:h-14 sm:w-14 place-items-center overflow-hidden rounded-xl sm:rounded-2xl bg-white/10 ring-1 ring-white/10 shadow-md transition-transform duration-300 group-hover:scale-105">
+<span class="text-sm sm:text-lg font-bold text-brand">S</span>
+</div>
+<span class="mt-2 text-[10px] sm:text-xs font-medium text-center line-clamp-1">SonyLIV</span></a><a class="group flex flex-col items-center rounded-2xl sm:rounded-3xl glass-panel p-2 sm:p-4 hover-lift hover:border-brand/40" href="platform/apple-tv-plus.html"><div class="grid h-10 w-10 sm:h-14 sm:w-14 place-items-center overflow-hidden rounded-xl sm:rounded-2xl bg-white/10 ring-1 ring-white/10 shadow-md transition-transform duration-300 group-hover:scale-105">
+<span class="text-sm sm:text-lg font-bold text-brand">A</span>
+</div>
+<span class="mt-2 text-[10px] sm:text-xs font-medium text-center line-clamp-1">Apple TV Plus</span></a>
+</div>
+<div class="mt-3 sm:hidden text-center">
+<a class="inline-flex items-center gap-1 rounded-full glass-chip px-3.5 py-1.5 text-xs font-medium text-brand press" href="platforms.html">See all platforms<svg aria-hidden="true" class="lucide lucide-chevron-right h-3.5 w-3.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path></svg></a>
+</div>
+</div>
+</section>
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                Trending Now
+              </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="movie/1003596.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="Avengers: Doomsday" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/jzPwsojjFStf5lR5Nm07w2hH56G.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>7.6
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        Avengers: Doomsday
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+</div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="movie/1170608.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="Dune: Part Three" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>5.5
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        Dune: Part Three
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+</div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="movie/1400940.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="Clayface" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/9l1NuFjel2j89hiuiJbsxfblqjy.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>7.7
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        Clayface
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+</div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="movie/1437511.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="How to Rob a Bank" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>6.4
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        How to Rob a Bank
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+</div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="movie/791523.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="Wildwood" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>8.3
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        Wildwood
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+</div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="movie/1137888.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="The Man with the Bag" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>6.5
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        The Man with the Bag
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+</div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="movie/1368337.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="The Odyssey" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>8.0
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        The Odyssey
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+</div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="movie/969681.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="Spider-Man: Brand New Day" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>8.4
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        Spider-Man: Brand New Day
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+</div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="movie/1379537.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="The Gallerist" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>6.1
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        The Gallerist
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+</div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="tv/64840.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="Signal" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/9icDiP3TCTade5zGO6BizxaIp1o.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>8.1
+                      </div>
+<div class="absolute top-2 right-2 rounded-full scrim px-2 py-1 text-[10px] font-semibold uppercase tracking-wider">
+                        TV
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        Signal
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2016<!-- -->
+<!-- -->· Series
+                      </div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="movie/858035.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="Klara and the Sun" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/xqovj2p6HRsgHxN81qYAYF4StgM.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>5.9
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        Klara and the Sun
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+</div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="movie/1625106.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="Permafrost" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/3H3s1dA2jfY7SBM3YFPcaAdfk68.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>7.3
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        Permafrost
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+</div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="tv/256726.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="Tantara" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/63basY5kmrmqYRsgV2K6WToZdnl.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>10.0
+                      </div>
+<div class="absolute top-2 right-2 rounded-full scrim px-2 py-1 text-[10px] font-semibold uppercase tracking-wider">
+                        TV
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        Tantara
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+<!-- -->· Series
+                      </div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="tv/270596.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="The Murder of JonBenét Ramsey" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/2vFM9CuJEyiytSS9ni8X5dqtBBL.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>6.8
+                      </div>
+<div class="absolute top-2 right-2 rounded-full scrim px-2 py-1 text-[10px] font-semibold uppercase tracking-wider">
+                        TV
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        The Murder of JonBenét Ramsey
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+<!-- -->· Series
+                      </div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="movie/1255833.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="Whalefall" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>7.2
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        Whalefall
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+</div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="movie/1300968.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="The Hunger Games: Sunrise on the Reaping" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/5ffVOGY3x3Sn3jovzvycJeizpks.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>7.6
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        The Hunger Games: Sunrise on the Reaping
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+</div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="tv/259909.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="Dexter: Resurrection" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/o2Oyi3boT100bY5kCP4MBiTeetO.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>8.5
+                      </div>
+<div class="absolute top-2 right-2 rounded-full scrim px-2 py-1 text-[10px] font-semibold uppercase tracking-wider">
+                        TV
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        Dexter: Resurrection
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2025<!-- -->
+<!-- -->· Series
+                      </div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="movie/1401586.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="Sonic the Hedgehog 4" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        Sonic the Hedgehog 4
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2027<!-- -->
+</div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="tv/258862.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="Sacred Jewel" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>6.3
+                      </div>
+<div class="absolute top-2 right-2 rounded-full scrim px-2 py-1 text-[10px] font-semibold uppercase tracking-wider">
+                        TV
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        Sacred Jewel
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+<!-- -->· Series
+                      </div>
+</div></a>
+</div>
+<div class="snap-start">
+<a class="group relative block w-[150px] sm:w-[170px] shrink-0 hover-lift" href="movie/1402181.html"><div class="relative aspect-[2/3] overflow-hidden rounded-2xl sm:rounded-3xl bg-muted ring-1 ring-(--glass-border) shadow-[0_12px_30px_-16px_rgb(0_0_0/0.6)] transition-[box-shadow,--tw-ring-color] duration-300 group-hover:ring-brand/60">
+<img alt="Scene" class="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110" loading="lazy" src="https://image.tmdb.org/t/p/w342/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg"/>
+<div class="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_0_rgb(255_255_255/0.12)]"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+<div class="absolute inset-0 grid place-items-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+<span class="grid h-14 w-14 scale-90 place-items-center rounded-full bg-brand text-brand-foreground shadow-[0_12px_30px_-8px] shadow-brand/60 specular transition-transform duration-300 group-hover:scale-100"><svg aria-hidden="true" class="lucide lucide-play h-6 w-6 fill-current ml-0.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></span>
+</div>
+<div class="absolute top-2 left-2 flex items-center gap-1 rounded-full scrim px-2 py-1 text-[11px] font-semibold">
+<svg aria-hidden="true" class="lucide lucide-star h-3 w-3 fill-brand text-brand" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></svg>7.6
+                      </div>
+</div>
+<div class="mt-2.5 px-1">
+<div class="truncate text-sm font-medium transition-colors group-hover:text-brand">
+                        Scene
+                      </div>
+<div class="text-xs text-muted-foreground">
+                        2026<!-- -->
+</div>
+</div></a>
+</div>
+</div>
+</div>
+</section>
+<div class="min-h-[200px]">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  Bollywood Hits
+                </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<section class="mx-auto max-w-7xl px-4 sm:px-6">
+<div class="mb-3 flex items-end justify-between gap-3">
+<div>
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  Class of Comedy
+                </h2>
+<p class="text-xs sm:text-sm text-muted-foreground">
+                  Latest released episodes from India's favourite comedy
+                  shows.
+                </p>
+</div>
+</div>
+<div class="hide-scrollbar -mx-1 flex gap-3 overflow-x-auto scroll-smooth px-1 pt-1 pb-4 snap-x snap-mandatory sm:gap-4">
+<div class="aspect-video w-[80%] shrink-0 rounded-2xl sm:rounded-3xl skeleton sm:w-[48%] lg:w-[32%]"></div>
+<div class="aspect-video w-[80%] shrink-0 rounded-2xl sm:rounded-3xl skeleton sm:w-[48%] lg:w-[32%]"></div>
+<div class="aspect-video w-[80%] shrink-0 rounded-2xl sm:rounded-3xl skeleton sm:w-[48%] lg:w-[32%]"></div>
+<div class="aspect-video w-[80%] shrink-0 rounded-2xl sm:rounded-3xl skeleton sm:w-[48%] lg:w-[32%]"></div>
+<div class="aspect-video w-[80%] shrink-0 rounded-2xl sm:rounded-3xl skeleton sm:w-[48%] lg:w-[32%]"></div>
+<div class="aspect-video w-[80%] shrink-0 rounded-2xl sm:rounded-3xl skeleton sm:w-[48%] lg:w-[32%]"></div>
+</div>
+</section>
+<div class="min-h-[200px]">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  Popular Movies
+                </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div class="min-h-[200px]">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  Indian TV Serials
+                </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div class="min-h-[200px]">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  Popular TV Shows
+                </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div class="min-h-[200px]">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  South Indian Cinema
+                </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div class="min-h-[200px]">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  Now Playing in Theatres
+                </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div class="min-h-[200px]">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  Top Rated Movies
+                </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div class="min-h-[200px]">
+<section class="group/row relative">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between mb-3 sm:mb-4">
+<h2 class="text-lg sm:text-xl font-semibold tracking-tight">
+                  Top Rated TV Shows
+                </h2>
+<div class="hidden md:flex items-center gap-1 rounded-full glass-chip p-1 opacity-0 transition-opacity duration-300 group-hover/row:opacity-100 focus-within:opacity-100">
+<button aria-label="Scroll left" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-left h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 18-6-6 6-6"></path>
+</svg></button><button aria-label="Scroll right" class="grid h-8 w-8 place-items-center rounded-full transition hover:bg-(--chip-bg-hover) press">
+<svg aria-hidden="true" class="lucide lucide-chevron-right h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="m9 18 6-6-6-6"></path>
+</svg>
+</button>
+</div>
+</div>
+<div class="hide-scrollbar flex gap-3 sm:gap-4 overflow-x-auto scroll-smooth px-4 sm:px-6 pt-1 pb-3 [scroll-padding-inline:1rem] snap-x snap-mandatory md:snap-none">
+<div class="mx-auto w-full max-w-[77rem] flex gap-3 sm:gap-4">
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+<div class="w-[150px] sm:w-[170px] shrink-0">
+<div class="aspect-[2/3] rounded-2xl sm:rounded-3xl skeleton"></div>
+<div class="mt-2.5 h-3 w-3/4 rounded-full skeleton"></div>
+<div class="mt-1.5 h-2 w-1/3 rounded-full skeleton"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+<footer class="mt-24 px-3 sm:px-6 md:pb-8 pb-dock">
+<div class="relative mx-auto max-w-7xl overflow-hidden rounded-[2rem] glass-panel">
+<a class="group flex flex-col gap-3 border-b border-border/60 px-6 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-8" href="support.html"><span class="flex items-center gap-3"><span class="grid h-8 w-8 place-items-center rounded-xl bg-brand/15 text-brand"><svg aria-hidden="true" class="lucide lucide-megaphone h-4 w-4" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"></path>
+<path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14"></path>
+<path d="M8 6v8"></path></svg></span><span class="text-sm"><span class="font-semibold">Your brand here.</span>
+<span class="text-muted-foreground">Sponsor IMDbPlay and reach lakhs of viewers.</span></span></span><span class="inline-flex w-fit items-center gap-1.5 rounded-full bg-brand px-3.5 py-1.5 text-xs font-semibold text-brand-foreground transition group-hover:opacity-90"><svg aria-hidden="true" class="lucide lucide-heart h-3.5 w-3.5" fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"></path>
+</svg>
+              Support or sponsor</span></a>
+<div class="grid gap-7 px-6 py-7 sm:px-8 md:grid-cols-[1.3fr_1fr_1fr] md:gap-8">
+<div class="flex flex-col items-center text-center md:items-start md:text-left">
+<a aria-current="page" class="inline-flex items-center gap-2.5 active" data-status="active" href="index.html"><img alt="IMDB Play" class="h-9 w-9 rounded-xl ring-1 ring-border" height="36" loading="lazy" src="icon-96.png" width="36"/><span class="font-semibold tracking-tight">IMDB <span class="text-brand">Play</span></span></a>
+<p class="mt-3 max-w-xs text-sm text-muted-foreground">
+                Free movies and shows. No login, no subscription.
+              </p>
+<div class="mt-4"></div>
+</div>
+<nav aria-label="Help" class="text-center md:text-left">
+<div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+                Help
+              </div>
+<ul class="mt-3 flex flex-wrap justify-center gap-2 md:justify-start">
+<li>
+<a class="inline-flex rounded-full glass-chip px-3 py-1.5 text-sm text-foreground/80 transition hover:text-foreground" href="about.html">About</a>
+</li>
+<li>
+<a class="inline-flex rounded-full glass-chip px-3 py-1.5 text-sm text-foreground/80 transition hover:text-foreground" href="request.html">Request</a>
+</li>
+<li>
+<a class="inline-flex rounded-full glass-chip px-3 py-1.5 text-sm text-foreground/80 transition hover:text-foreground" href="support.html">Support us</a>
+</li>
+<li>
+<a class="inline-flex rounded-full glass-chip px-3 py-1.5 text-sm text-foreground/80 transition hover:text-foreground" href="dmca.html">DMCA</a>
+</li>
+<li>
+<a class="inline-flex rounded-full glass-chip px-3 py-1.5 text-sm text-foreground/80 transition hover:text-foreground" href="about.html#privacy">Privacy &amp; Terms</a>
+</li>
+</ul>
+</nav>
+<div class="text-center md:text-left">
+<div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
+                Get the extension
+              </div>
+<div class="mx-auto mt-3 grid max-w-xs grid-cols-2 gap-2 md:mx-0">
+<a class="flex items-center justify-center gap-2 rounded-xl glass-chip px-3 py-2 text-sm font-medium hover-lift md:justify-start" href="https://github.com/cu-sanjay/IMDbPlay#installation" rel="noopener noreferrer" target="_blank"><svg class="h-4 w-4 text-browser-chrome" fill="currentColor" height="1em" stroke="currentColor" stroke-width="0" viewbox="0 0 512 512" width="1em" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 256C0 209.4 12.47 165.6 34.27 127.1L144.1 318.3C166 357.5 207.9 384 256 384C270.3 384 283.1 381.7 296.8 377.4L220.5 509.6C95.9 492.3 0 385.3 0 256zM365.1 321.6C377.4 302.4 384 279.1 384 256C384 217.8 367.2 183.5 340.7 160H493.4C505.4 189.6 512 222.1 512 256C512 397.4 397.4 511.1 256 512L365.1 321.6zM477.8 128H256C193.1 128 142.3 172.1 130.5 230.7L54.19 98.47C101 38.53 174 0 256 0C350.8 0 433.5 51.48 477.8 128V128zM168 256C168 207.4 207.4 168 256 168C304.6 168 344 207.4 344 256C344 304.6 304.6 344 256 344C207.4 344 168 304.6 168 256z"></path></svg>Chrome</a><a class="flex items-center justify-center gap-2 rounded-xl glass-chip px-3 py-2 text-sm font-medium hover-lift md:justify-start" href="https://addons.mozilla.org/en-US/firefox/addon/imdb-play/" rel="noopener noreferrer" target="_blank"><svg class="h-4 w-4 text-browser-firefox" fill="currentColor" height="1em" stroke="currentColor" stroke-width="0" viewbox="0 0 512 512" width="1em" xmlns="http://www.w3.org/2000/svg">
+<path d="M130.22 127.548C130.38 127.558 130.3 127.558 130.22 127.548V127.548ZM481.64 172.898C471.03 147.398 449.56 119.898 432.7 111.168C446.42 138.058 454.37 165.048 457.4 185.168C457.405 185.306 457.422 185.443 457.45 185.578C429.87 116.828 383.098 89.1089 344.9 28.7479C329.908 5.05792 333.976 3.51792 331.82 4.08792L331.7 4.15792C284.99 30.1109 256.365 82.5289 249.12 126.898C232.503 127.771 216.219 131.895 201.19 139.035C199.838 139.649 198.736 140.706 198.066 142.031C197.396 143.356 197.199 144.87 197.506 146.323C197.7 147.162 198.068 147.951 198.586 148.639C199.103 149.327 199.76 149.899 200.512 150.318C201.264 150.737 202.096 150.993 202.954 151.071C203.811 151.148 204.676 151.045 205.491 150.768L206.011 150.558C221.511 143.255 238.408 139.393 255.541 139.238C318.369 138.669 352.698 183.262 363.161 201.528C350.161 192.378 326.811 183.338 304.341 187.248C392.081 231.108 368.541 381.784 246.951 376.448C187.487 373.838 149.881 325.467 146.421 285.648C146.421 285.648 157.671 243.698 227.041 243.698C234.541 243.698 255.971 222.778 256.371 216.698C256.281 214.698 213.836 197.822 197.281 181.518C188.434 172.805 184.229 168.611 180.511 165.458C178.499 163.75 176.392 162.158 174.201 160.688C168.638 141.231 168.399 120.638 173.51 101.058C148.45 112.468 128.96 130.508 114.8 146.428H114.68C105.01 134.178 105.68 93.7779 106.25 85.3479C106.13 84.8179 99.022 89.0159 98.1 89.6579C89.5342 95.7103 81.5528 102.55 74.26 110.088C57.969 126.688 30.128 160.242 18.76 211.318C14.224 231.701 12 255.739 12 263.618C12 398.318 121.21 507.508 255.92 507.508C376.56 507.508 478.939 420.281 496.35 304.888C507.922 228.192 481.64 173.82 481.64 172.898Z"></path></svg>Firefox</a><a class="flex items-center justify-center gap-2 rounded-xl glass-chip px-3 py-2 text-sm font-medium hover-lift md:justify-start" href="https://microsoftedge.microsoft.com/addons/detail/stream-movies-for-free-/plpglblclokedhebmdgnaajnmdipindi" rel="noopener noreferrer" target="_blank"><svg class="h-4 w-4 text-browser-edge" fill="currentColor" height="1em" stroke="currentColor" stroke-width="0" viewbox="0 0 512 512" width="1em" xmlns="http://www.w3.org/2000/svg">
+<path d="M120.1 37.44C161.1 12.23 207.7-.7753 255 .0016C423 .0016 512 123.8 512 219.5C511.9 252.2 499 283.4 476.1 306.7C453.2 329.9 422.1 343.2 389.4 343.7C314.2 343.7 297.9 320.6 297.9 311.7C297.9 307.9 299.1 305.5 302.7 302.3L303.7 301.1L304.1 299.5C314.6 288 320 273.3 320 257.9C320 179.2 237.8 115.2 136 115.2C98.46 114.9 61.46 124.1 28.48 142.1C55.48 84.58 111.2 44.5 119.8 38.28C120.6 37.73 120.1 37.44 120.1 37.44V37.44zM135.7 355.5C134.3 385.5 140.3 415.5 152.1 442.7C165.7 469.1 184.8 493.7 208.6 512C149.1 500.5 97.11 468.1 59.2 422.7C21.12 376.3 0 318.4 0 257.9C0 206.7 62.4 163.5 136 163.5C172.6 162.9 208.4 174.4 237.8 196.2L234.2 197.4C182.7 215 135.7 288.1 135.7 355.5V355.5zM469.8 400L469.1 400.1C457.3 418.9 443.2 435.2 426.9 449.6C396.1 477.6 358.8 495.1 318.1 499.5C299.5 499.8 281.3 496.3 264.3 488.1C238.7 477.8 217.2 458.1 202.7 435.1C188.3 411.2 181.6 383.4 183.7 355.5C183.1 335.4 189.1 315.2 198.7 297.3C212.6 330.4 236.2 358.6 266.3 378.1C296.4 397.6 331.8 407.6 367.7 406.7C398.7 407 429.8 400 457.9 386.2L459.8 385.3C463.7 383 467.5 381.4 471.4 385.3C475.9 390.2 473.2 394.5 470.2 399.3C470 399.5 469.9 399.8 469.8 400V400z"></path></svg>Edge</a><a class="flex items-center justify-center gap-2 rounded-xl glass-chip px-3 py-2 text-sm font-medium hover-lift md:justify-start" href="https://github.com/cu-sanjay/IMDbPlay" rel="noopener noreferrer" target="_blank"><svg class="h-4 w-4 text-browser-github" fill="currentColor" height="1em" stroke="currentColor" stroke-width="0" viewbox="0 0 496 512" width="1em" xmlns="http://www.w3.org/2000/svg">
+<path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"></path></svg>GitHub</a>
+</div>
+</div>
+</div>
+<div class="flex flex-col items-center gap-2 border-t border-border/60 px-6 py-4 text-center text-xs text-muted-foreground sm:px-8 md:flex-row md:justify-between md:text-left">
+<p class="max-w-3xl leading-relaxed">
+              ©
+              <!-- -->2026<!-- -->
+              IMDB Play. We do not host any files; all streams come from third
+              party providers. Rights holders: use our<!-- -->
+<a class="font-medium text-foreground hover:text-brand" href="dmca.html">DMCA page</a>
+<!-- -->or<!-- -->
+<a class="font-medium text-foreground hover:text-brand" href="mailto:support@imdbplay.tech">support@imdbplay.tech</a>.
+            </p>
+<span class="shrink-0">Built by<!-- -->
+<a class="font-medium text-foreground hover:text-brand" href="https://github.com/cu-sanjay/IMDbPlay" rel="noopener noreferrer" target="_blank">Sannjay</a></span>
+</div>
+</div>
+</footer>
+</div>
+<script>
+      (function (a, f) {
+        let l;
+        try {
+          l = JSON.parse(sessionStorage.getItem(a) || "{}");
+        } catch {
+          return;
+        }
+        const n = l?.[f || history.state?.__TSR_key];
+        let c = !1;
+        for (const t in n) {
+          const e = n[t],
+            o = e?.scrollX,
+            s = e?.scrollY;
+          if (Number.isFinite(o) && Number.isFinite(s)) {
+            if (t === "window") (scrollTo(o, s), (c = !0));
+            else if (t)
+              try {
+                const r = document.querySelector(t);
+                r && ((r.scrollLeft = o), (r.scrollTop = s));
+              } catch {}
+          }
+        }
+        if (c) return;
+        const i = location.hash.slice(1);
+        if (i) {
+          const t = history.state?.__hashScrollIntoViewOptions ?? !0;
+          if (t) {
+            const e = document.getElementById(i);
+            e && e.scrollIntoView(t);
+          }
+          return;
+        }
+        scrollTo(0, 0);
+      })("tsr-scroll-restoration-v1_3");
+      document.currentScript.remove();
+    </script>
+<!--/$-->
+<section aria-atomic="false" aria-label="Notifications alt+T" aria-live="polite" aria-relevant="additions text" tabindex="-1"></section>
+<script data-tsr-stream-part="">
+      (self.$R = self.$R || {})["tsr"] = [];
+      self.$_TSR = {
+        h() {
+          ((this.hydrated = !0), this.c());
+        },
+        e() {
+          ((this.streamEnded = !0), this.c());
+        },
+        c() {
+          this.hydrated &&
+            this.streamEnded &&
+            (delete self.$_TSR, delete self.$R.tsr);
+        },
+        p(e) {
+          this.initialized ? e() : this.buffer.push(e);
+        },
+        buffer: [],
+      };
+      $_TSR.router = (($R) =>
+        ($R[0] = {
+          manifest: ($R[1] = {
+            routes: ($R[2] = {
+              __root__: ($R[3] = {
+                preloads: ($R[4] = [
+                  "/assets/index-Bm3Ynoxw.js",
+                  "/assets/useSelector-Arju1Fqk.js",
+                  "/assets/footer-CsWNUCO3.js",
+                  "/assets/root-CDpNo7ef.js",
+                  "/assets/firebase-CLTNYJaH.js",
+                  "/assets/tmdb-xYjEm1g-.js",
+                ]),
+                scripts: ($R[5] = [
+                  ($R[6] = {
+                    attrs: ($R[7] = {
+                      type: "module",
+                      async: !0,
+                      src: "/assets/index-Bm3Ynoxw.js",
+                    }),
+                  }),
+                ]),
+              }),
+              "/": ($R[8] = {
+                preloads: ($R[9] = [
+                  "/assets/routes-EvRLmI5T.js",
+                  "/assets/useQueries-26vsy7vM.js",
+                  "/assets/useQuery-fu1fQfhM.js",
+                  "/assets/media-row-B-p01Bsx.js",
+                  "/assets/info-DSle47zb.js",
+                  "/assets/play-CdyOTbk3.js",
+                  "/assets/star-MvmHLno1.js",
+                  "/assets/lazy-media-row-CX_zopGE.js",
+                  "/assets/library-row-ktDKaLxK.js",
+                  "/assets/library-DrB0rUkv.js",
+                ]),
+              }),
+            }),
+          }),
+          matches: ($R[10] = [
+            ($R[11] = {
+              i: "__root__ ",
+              u: 1796980062228,
+              s: "success",
+              ssr: !0,
+            }),
+            ($R[12] = {
+              i: "  ",
+              u: 1796980062364,
+              s: "success",
+              l: ($R[13] = {
+                trending: ($R[14] = {
+                  page: 1,
+                  results: ($R[15] = [
+                    ($R[16] = {
+                      adult: !1,
+                      backdrop_path: "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+                      genre_ids: ($R[17] = [878, 28, 12]),
+                      id: 1003596,
+                      title: "Avengers: Doomsday",
+                      original_language: "en",
+                      original_title: "Avengers: Doomsday",
+                      overview:
+                        "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+                      popularity: 359.5619,
+                      poster_path: "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+                      release_date: "2026-12-15",
+                      softcore: !1,
+                      video: !1,
+                      vote_average: 7.579,
+                      vote_count: 19,
+                      media_type: "movie",
+                    }),
+                    ($R[18] = {
+                      adult: !1,
+                      backdrop_path: "/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+                      genre_ids: ($R[19] = [878, 12]),
+                      id: 1170608,
+                      title: "Dune: Part Three",
+                      original_language: "en",
+                      original_title: "Dune: Part Three",
+                      overview:
+                        "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+                      popularity: 143.5688,
+                      poster_path: "/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
+                      release_date: "2026-12-15",
+                      softcore: !1,
+                      video: !1,
+                      vote_average: 5.45,
+                      vote_count: 20,
+                      media_type: "movie",
+                    }),
+                    ($R[20] = {
+                      adult: !1,
+                      backdrop_path: "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+                      genre_ids: ($R[21] = [27, 53, 878]),
+                      id: 1400940,
+                      title: "Clayface",
+                      original_language: "en",
+                      original_title: "Clayface",
+                      overview:
+                        "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+                      popularity: 233.1029,
+                      poster_path: "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+                      release_date: "2026-10-19",
+                      softcore: !1,
+                      video: !1,
+                      vote_average: 7.711,
+                      vote_count: 914,
+                      media_type: "movie",
+                    }),
+                    ($R[22] = {
+                      adult: !1,
+                      backdrop_path: "/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+                      genre_ids: ($R[23] = [28, 80, 53]),
+                      id: 1437511,
+                      title: "How to Rob a Bank",
+                      original_language: "en",
+                      original_title: "How to Rob a Bank",
+                      overview:
+                        "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+                      popularity: 122.206,
+                      poster_path: "/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+                      release_date: "2026-11-10",
+                      softcore: !1,
+                      video: !1,
+                      vote_average: 6.405,
+                      vote_count: 147,
+                      media_type: "movie",
+                    }),
+                    ($R[24] = {
+                      adult: !1,
+                      backdrop_path: "/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+                      genre_ids: ($R[25] = [16, 12, 14]),
+                      id: 791523,
+                      title: "Wildwood",
+                      original_language: "en",
+                      original_title: "Wildwood",
+                      overview:
+                        "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+                      popularity: 110.4836,
+                      poster_path: "/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+                      release_date: "2026-10-22",
+                      softcore: !1,
+                      video: !1,
+                      vote_average: 8.3,
+                      vote_count: 394,
+                      media_type: "movie",
+                    }),
+                    ($R[26] = {
+                      adult: !1,
+                      backdrop_path: "/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+                      genre_ids: ($R[27] = [10751, 35, 28, 14]),
+                      id: 1137888,
+                      title: "The Man with the Bag",
+                      original_language: "en",
+                      original_title: "The Man with the Bag",
+                      overview:
+                        "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+                      popularity: 138.9458,
+                      poster_path: "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+                      release_date: "2026-12-02",
+                      softcore: !1,
+                      video: !1,
+                      vote_average: 6.5,
+                      vote_count: 306,
+                      media_type: "movie",
+                    }),
+                    ($R[28] = {
+                      adult: !1,
+                      backdrop_path: "/CB00q3rBf09v8OC0FVNPlBtwmN.jpg",
+                      genre_ids: ($R[29] = [12, 28, 14]),
+                      id: 1368337,
+                      title: "The Odyssey",
+                      original_language: "en",
+                      original_title: "The Odyssey",
+                      overview:
+                        "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+                      popularity: 250.5652,
+                      poster_path: "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+                      release_date: "2026-07-15",
+                      softcore: !1,
+                      video: !1,
+                      vote_average: 8,
+                      vote_count: 5960,
+                      media_type: "movie",
+                    }),
+                    ($R[30] = {
+                      adult: !1,
+                      backdrop_path: "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+                      genre_ids: ($R[31] = [878, 28, 12]),
+                      id: 969681,
+                      title: "Spider-Man: Brand New Day",
+                      original_language: "en",
+                      original_title: "Spider-Man: Brand New Day",
+                      overview:
+                        "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+                      popularity: 209.0899,
+                      poster_path: "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+                      release_date: "2026-07-29",
+                      softcore: !1,
+                      video: !1,
+                      vote_average: 8.43,
+                      vote_count: 7504,
+                      media_type: "movie",
+                    }),
+                    ($R[32] = {
+                      adult: !1,
+                      backdrop_path: "/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+                      genre_ids: ($R[33] = [35, 18]),
+                      id: 1379537,
+                      title: "The Gallerist",
+                      original_language: "en",
+                      original_title: "The Gallerist",
+                      overview:
+                        "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+                      popularity: 74.552,
+                      poster_path: "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+                      release_date: "2026-12-04",
+                      softcore: !1,
+                      video: !1,
+                      vote_average: 6.14,
+                      vote_count: 89,
+                      media_type: "movie",
+                    }),
+                    ($R[34] = {
+                      adult: !1,
+                      backdrop_path: "/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+                      genre_ids: ($R[35] = [80, 9648, 10765, 18]),
+                      id: 64840,
+                      name: "Signal",
+                      original_language: "ko",
+                      original_name: "시그널",
+                      overview:
+                        "\u2028Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+                      popularity: 50.9341,
+                      poster_path: "/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+                      first_air_date: "2016-01-22",
+                      softcore: !1,
+                      vote_average: 8.147,
+                      vote_count: 217,
+                      media_type: "tv",
+                      origin_country: ($R[36] = ["KR"]),
+                    }),
+                    ($R[37] = {
+                      adult: !1,
+                      backdrop_path: "/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+                      genre_ids: ($R[38] = [878, 18]),
+                      id: 858035,
+                      title: "Klara and the Sun",
+                      original_language: "en",
+                      original_title: "Klara and the Sun",
+                      overview:
+                        "When Klara, an Artificial Friend who wants nothing more than to find the perfect home, meets Josie, each immediately senses a kindred spirit in the other. Josie has a fraught relationship with her mother and they've suffered great loss, but Klara's innocent wonder and unwavering loyalty begin to heal the family and bring light to Josie's complicated world.",
+                      popularity: 62.8685,
+                      poster_path: "/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+                      release_date: "2026-10-21",
+                      softcore: !1,
+                      video: !1,
+                      vote_average: 5.948,
+                      vote_count: 67,
+                      media_type: "movie",
+                    }),
+                    ($R[39] = {
+                      adult: !1,
+                      backdrop_path: "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+                      genre_ids: ($R[40] = [35, 28]),
+                      id: 1625106,
+                      title: "Permafrost",
+                      original_language: "sv",
+                      original_title: "Permafrost",
+                      overview:
+                        "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+                      popularity: 24.3182,
+                      poster_path: "/3H3s1dA2jfY7SBM3YFPcaAdfk68.jpg",
+                      release_date: "2026-12-10",
+                      softcore: !1,
+                      video: !1,
+                      vote_average: 7.3,
+                      vote_count: 3,
+                      media_type: "movie",
+                    }),
+                    ($R[41] = {
+                      adult: !1,
+                      backdrop_path: "/ijYxv1GpYVpZpENQPgxacc2PpCC.jpg",
+                      genre_ids: ($R[42] = [18, 10768]),
+                      id: 256726,
+                      name: "Tantara",
+                      original_language: "ko",
+                      original_name: "천천히 강렬하게",
+                      overview:
+                        "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+                      popularity: 10.2042,
+                      poster_path: "/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+                      first_air_date: "2026-12-11",
+                      softcore: !1,
+                      vote_average: 10,
+                      vote_count: 1,
+                      media_type: "tv",
+                      origin_country: ($R[43] = ["KR"]),
+                    }),
+                    ($R[44] = {
+                      adult: !1,
+                      backdrop_path: "/1iXlTdOWpMeCHftkMFwUAG3w02s.jpg",
+                      genre_ids: ($R[45] = [18, 80]),
+                      id: 270596,
+                      name: "The Murder of JonBenét Ramsey",
+                      original_language: "en",
+                      original_name: "The Murder of JonBenét Ramsey",
+                      overview:
+                        "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
+                      popularity: 37.5225,
+                      poster_path: "/2vFM9CuJEyiytSS9ni8X5dqtBBL.jpg",
+                      first_air_date: "2026-12-10",
+                      softcore: !1,
+                      vote_average: 6.8,
+                      vote_count: 4,
+                      media_type: "tv",
+                      origin_country: ($R[46] = ["US"]),
+                    }),
+                    ($R[47] = {
+                      adult: !1,
+                      backdrop_path: "/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+                      genre_ids: ($R[48] = [53]),
+                      id: 1255833,
+                      title: "Whalefall",
+                      original_language: "en",
+                      original_title: "Whalefall",
+                      overview:
+                        "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
+                      popularity: 87.2434,
+                      poster_path: "/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+                      release_date: "2026-10-14",
+                      softcore: !1,
+                      video: !1,
+                      vote_average: 7.21,
+                      vote_count: 454,
+                      media_type: "movie",
+                    }),
+                    ($R[49] = {
+                      adult: !1,
+                      backdrop_path: "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+                      genre_ids: ($R[50] = [878, 28, 12]),
+                      id: 1300968,
+                      title: "The Hunger Games: Sunrise on the Reaping",
+                      original_language: "en",
+                      original_title:
+                        "The Hunger Games: Sunrise on the Reaping",
+                      overview:
+                        "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+                      popularity: 181.2225,
+                      poster_path: "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+                      release_date: "2026-11-18",
+                      softcore: !1,
+                      video: !1,
+                      vote_average: 7.619,
+                      vote_count: 666,
+                      media_type: "movie",
+                    }),
+                    ($R[51] = {
+                      adult: !1,
+                      backdrop_path: "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+                      genre_ids: ($R[52] = [80, 18, 9648]),
+                      id: 259909,
+                      name: "Dexter: Resurrection",
+                      original_language: "en",
+                      original_name: "Dexter: Resurrection",
+                      overview:
+                        "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+                      popularity: 82.1682,
+                      poster_path: "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+                      first_air_date: "2025-07-13",
+                      softcore: !1,
+                      vote_average: 8.547,
+                      vote_count: 812,
+                      media_type: "tv",
+                      origin_country: ($R[53] = ["US"]),
+                    }),
+                    ($R[54] = {
+                      adult: !1,
+                      backdrop_path: "/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
+                      genre_ids: ($R[55] = [35, 28, 10751, 878]),
+                      id: 1401586,
+                      title: "Sonic the Hedgehog 4",
+                      original_language: "en",
+                      original_title: "Sonic the Hedgehog 4",
+                      overview:
+                        "Just when life in Green Hills seems back to normal, a mysterious hammer-wielding hedgehog named Amy arrives to deliver a warning; Sonic's arch nemesis Dr. Robotnik is alive and planning to rewrite history in order to rule the world. Now it's up to Sonic and his friends, along with Shadow, to embark on a high-speed thrill ride through time to stop Robotnik and his seemingly unstoppable new creation.",
+                      popularity: 55.938,
+                      poster_path: "/fszzCq8FHAw0Z5aTu9EuRtcpDuP.jpg",
+                      release_date: "2027-03-11",
+                      softcore: !1,
+                      video: !1,
+                      vote_average: 0,
+                      vote_count: 0,
+                      media_type: "movie",
+                    }),
+                    ($R[56] = {
+                      adult: !1,
+                      backdrop_path: "/wJ3gltGyEKmFidro2MoNNHbi9NS.jpg",
+                      genre_ids: ($R[57] = [18, 10759]),
+                      id: 258862,
+                      name: "Sacred Jewel",
+                      original_language: "ko",
+                      original_name: "신의 구슬",
+                      overview:
+                        "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
+                      popularity: 46.4817,
+                      poster_path: "/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
+                      first_air_date: "2026-12-05",
+                      softcore: !1,
+                      vote_average: 6.3,
+                      vote_count: 7,
+                      media_type: "tv",
+                      origin_country: ($R[58] = ["KR"]),
+                    }),
+                    ($R[59] = {
+                      adult: !1,
+                      backdrop_path: "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+                      genre_ids: ($R[60] = [35, 10749, 80, 28]),
+                      id: 1402181,
+                      title: "Scene",
+                      original_language: "ta",
+                      original_title: "சீன்",
+                      overview:
+                        "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+                      popularity: 162.8662,
+                      poster_path: "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+                      release_date: "2026-11-05",
+                      softcore: !1,
+                      video: !1,
+                      vote_average: 7.575,
+                      vote_count: 40,
+                      media_type: "movie",
+                    }),
+                  ]),
+                  total_pages: 500,
+                  total_results: 10000,
+                }),
+              }),
+              ssr: !0,
+            }),
+          ]),
+        }))($R["tsr"]);
+      $_TSR.e();
+      {
+        let s = document.currentScript,
+          p;
+        while (
+          (p = s.previousElementSibling) &&
+          p.hasAttribute("data-tsr-stream-part")
+        )
+          p.remove();
+        s.remove();
+      }
+    </script>
+<script async="" src="assets/index-Bm3Ynoxw.js" type="module"></script>
+<script>
+      document.currentScript.remove(); /*$tsr-stream-boundary*/
+    </script>
+<script>
+      (function () {
+        function c() {
+          var b =
+            a.contentDocument || (a.contentWindow && a.contentWindow.document);
+          if (b) {
+            var d = b.createElement("script");
+            d.innerHTML =
+              "window.__CF$cv$params={r:'a683572caf86a60e',t:'MTc5Njk4MDA2Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a683572caf86a60e',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";
+            b.getElementsByTagName("head")[0].appendChild(d);
+          }
+        }
+        if (document.body) {
+          var a = document.createElement("iframe");
+          a.height = 1;
+          a.width = 1;
+          a.style.position = "absolute";
+          a.style.top = 0;
+          a.style.left = 0;
+          a.style.border = "none";
+          a.style.visibility = "hidden";
+          document.body.appendChild(a);
+          if ("loading" !== document.readyState) c();
+          else if (window.addEventListener)
+            document.addEventListener("DOMContentLoaded", c);
+          else {
+            var e = document.onreadystatechange || function () {};
+            document.onreadystatechange = function (b) {
+              e(b);
+              "loading" !== document.readyState &&
+                ((document.onreadystatechange = e), c());
+            };
+          }
+        }
+      })();
+    </script>
+</body>
+</html>
